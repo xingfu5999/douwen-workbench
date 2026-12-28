@@ -1,0 +1,66 @@
+name: 抖闻工坊每日自动抓新闻并发布
+
+on:
+  schedule:
+    - cron: '30 23 * * *'
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  fetch-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 运行 Horizon 架构采集脚本抓取近24小时新闻
+        run: |
+          python3 scripts/fetch_news.py --config config.horizon.json --hours 24 --output data/latest_news.json
+
+      - name: 保存当日抓取结果回仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/latest_news.json data/latest_news.js data/latest_digest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto update daily news [skip ci]"
+            git push
+          fi
+
+      - name: 打包静态站点文件
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          [ -f standalone_all_in_one.html ] && cp standalone_all_in_one.html _site/ || true
+          [ -d editorial_photos ] && cp -r editorial_photos _site/ || true
+          [ -d data ] && cp -r data _site/ || true
+
+      - name: 配置 GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: 上传页面产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
