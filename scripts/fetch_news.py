@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
 """
-抖闻工坊 · Horizon 架构实时新闻采集与核验脚本（专为 WorkBuddy / 本地定时运行优化）
-参考 https://github.com/Thysrael/Horizon 设计：
-1. 并发拉取结构化 RSS/Atom（支持国内直连权威源 + 可选 Google News 源，自动兼容 HTTP_PROXY/HTTPS_PROXY）
-2. 强制解析并保留新闻原始发布时间（绝不把抓取时间当首发时间），严格按 --hours 过滤
-3. 同题 Jaccard 去重并合并多信源 + 防汇总水文降权 + 0-10 评分门槛 + 四大板块均衡配额
-4. 同步输出 3 份产物：
-   - data/latest_news.json   (Horizon 标准 JSON，支持网页端手动导入或程序读取)
-   - data/latest_news.js     (浏览器免服务器自动加载脚本，双击 index.html 即自动刷新今日热点)
-   - data/latest_digest.md   (Horizon 风格每日核验简报，含原始日期、信源和原文直达链接)
+抖闻工坊 · Horizon 架构实时新闻采集与合规校核脚本
+1. 并发拉取结构化 RSS/Atom，强制保留原始发布时间（按 --hours 过滤）
+2. 强化同题去重（同义词归一化 + 核心主题合并，优先保留含具体数据的标题，杜绝 GDP/长三角指数重复上榜）
+3. 自动合规防误导标注：
+   - 立法草案/一审/二审/征求意见稿：自动标注「草案，尚未生效」
+   - 央行逆回购/MLF：自动提取净投放/净回笼，并明确区分「操作额」与「实际净投放」
+4. 同步输出 data/latest_news.json、data/latest_news.js、data/latest_digest.md
 """
 import argparse
 import datetime
@@ -23,7 +21,10 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROUNDUP_RE = re.compile(r'晚报|综述|新闻早报|盘前必读|日报速递|早间播报|龙虎榜|主力资金|涨停复盘|盘点|直播|早知道|早报')
 HIGH_VALUE_RE = re.compile(r'医保|社保|养老|地铁|高铁|补贴|以旧换新|降息|降准|LPR|央行|证监会|发改委|统计局|国常会|消费|个税|房贷|新能源|AI|芯片')
-UA = 'DouwenHorizonCollector/1.1 (+https://github.com/Thysrael/Horizon)'
+DRAFT_LAW_RE = re.compile(r'(草案|征求意见稿|一审|二审|三审|提请审议)')
+REPO_OP_RE = re.compile(r'(逆回购|MLF|中期借贷便利)')
+MEDIA_SUFFIX_RE = re.compile(r'\s*[-—–|｜]\s*[^-—–|｜]{2,18}$')
+UA = 'DouwenHorizonCollector/1.2 (+https://github.com/Thysrael/Horizon)'
 CN_TZ = datetime.timezone(datetime.timedelta(hours=8))
 
 
@@ -56,6 +57,41 @@ def parse_pub_datetime(pub_raw: str):
         return None
 
 
+def apply_compliance_guards(title: str, desc: str, src_name: str, date_str: str, clock_str: str):
+    dt_txt = f"{date_str} {clock_str}".strip()
+    facts = [f"{title}（原始出处：{src_name}，首发时间：{dt_txt}）"]
+    info_gap = '个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。'
+    summary = (desc or title)[:160]
+
+    # 1. 立法草案防误导护栏
+    if DRAFT_LAW_RE.search(title) or DRAFT_LAW_RE.search(desc):
+        if '尚未生效' not in title and '未生效' not in title:
+            title = f"{title}（草案，尚未生效）"
+        facts.insert(0, '【生效状态】当前仍处于立法草案/审议阶段，尚未正式颁布生效，具体条款以最终表决通过文本为准。')
+        if '尚未生效' not in summary:
+            summary = f"【草案尚未生效】{summary}"[:165]
+        info_gap = '合规提醒：该内容为法律草案/审议稿，尚未正式实施，发布图文时切勿表述为“已生效新规”。'
+
+    # 2. 央行逆回购操作额 vs 净投放/净回笼护栏
+    if REPO_OP_RE.search(title) or REPO_OP_RE.search(desc):
+        combined = f"{title} {desc}"
+        net_m = re.search(r'(净投放|净回笼)\s*([0-9.,]+亿元)', combined)
+        due_m = re.search(r'到期\s*([0-9.,]+亿元)|([0-9.,]+亿元)[^，。]{0,8}到期', combined)
+        if net_m:
+            net_str = f"{net_m.group(1)}{net_m.group(2)}"
+            if net_m.group(1) not in title:
+                title = f"{title}（实际{net_str}）"
+            due_txt = f"，当日到期{due_m.group(1) or due_m.group(2)}" if due_m else ''
+            facts.insert(0, f"【流动性口径】标题金额为当日操作额{due_txt}，公开市场实际实现{net_str}。")
+        else:
+            if '操作额' not in title and '净投放' not in title and '净回笼' not in title:
+                title = f"{title}（为操作额，非实际净投放）"
+            facts.insert(0, '【流动性口径】标题金额为央行当日公开市场操作额，实际净投放/净回笼需扣除当日逆回购到期量。')
+        info_gap = '合规提醒：播报央行逆回购时必须区分「操作额」与「实际净投放/净回笼」（操作额减当日到期量），避免夸大放水规模。'
+
+    return title, summary, facts, info_gap
+
+
 def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
     items = []
     req = urllib.request.Request(src['url'], headers={'User-Agent': UA})
@@ -71,11 +107,12 @@ def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
     nodes = root.findall('.//item') + root.findall('.//{http://www.w3.org/2005/Atom}entry')
     weight = float(src.get('weight', 1.0))
     for node in nodes:
-        title = clean_text(
+        raw_title = clean_text(
             node.findtext('title')
             or node.findtext('{http://www.w3.org/2005/Atom}title')
             or ''
         )
+        title = MEDIA_SUFFIX_RE.sub('', raw_title).strip() or raw_title
         link = (node.findtext('link') or '').strip()
         if not link:
             link_el = node.find('{http://www.w3.org/2005/Atom}link')
@@ -103,7 +140,6 @@ def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
             local_dt = pub_dt.astimezone(CN_TZ)
             date_str, clock_str = local_dt.strftime('%Y-%m-%d'), local_dt.strftime('%H:%M')
         else:
-            # 缺少原始发布时间时不伪装成当前时刻，仅标记日期待核验
             now_cn = datetime.datetime.now(CN_TZ)
             date_str, clock_str = now_cn.strftime('%Y-%m-%d'), ''
 
@@ -114,7 +150,11 @@ def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
             score += 1.1
         if len(desc) >= 40:
             score += 0.3
+        # 优先给包含具体数字/指标的标题轻微加权，去重时自动保留信息量更高的一条
+        if re.search(r'\d+(?:\.\d+)?(?:亿元|万亿|%|个百分点)', title):
+            score += 0.2
 
+        title, summary, facts, info_gap = apply_compliance_guards(title, desc, src['name'], date_str, clock_str)
         profile = src.get('profile', '社会热点')
         impact = (
             '影响A股/理财' if profile == '金融投资'
@@ -123,41 +163,71 @@ def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
         )
         items.append({
             'title': title,
-            'shortTitle': title[:28] + ('…' if len(title) > 28 else ''),
+            'shortTitle': title[:32] + ('…' if len(title) > 32 else ''),
             'category': profile,
             'impact': impact,
             'sources': [src['name']],
             'date': date_str,
             'clock': clock_str,
             'url': link,
-            'summary': (desc or title)[:160],
-            'facts': [f"{title}（原始出处：{src['name']}，首发日期：{date_str}{' ' + clock_str if clock_str else ''}）"],
-            'infoGap': '个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。',
+            'summary': summary,
+            'facts': facts,
+            'infoGap': info_gap,
             'score': round(min(10.0, max(1.0, score)), 1),
             'tags': [profile, src['name']]
         })
     return items
 
 
+def _norm_title_for_dedup(title: str) -> str:
+    s = title.replace('国内生产总值', 'GDP').replace('最终核实', '核实')
+    s = re.sub(r'（[^）]*）|\([^)]*\)', '', s)
+    s = re.sub(r'[^\u4e00-\u9fffA-Za-z0-9]', '', s)
+    return s.upper()
+
+
+def _char_bigrams(s: str) -> set:
+    if len(s) < 2:
+        return {s} if s else set()
+    return {s[i:i+2] for i in range(len(s) - 1)}
+
+
+def _is_same_topic(title1: str, title2: str, th: float) -> bool:
+    n1, n2 = _norm_title_for_dedup(title1), _norm_title_for_dedup(title2)
+    # 明确的核心专题指纹（如统计局 GDP 核实、长三角发展指数、央行当日逆回购等）
+    topic_rules = [
+        ('GDP', '核实'),
+        ('长三角', '发展指数'),
+        ('央行', '逆回购'),
+        ('托育服务法', '草案'),
+        ('人民银行法', '草案'),
+    ]
+    for k1, k2 in topic_rules:
+        if (k1 in n1 and k2 in n1) and (k1 in n2 and k2 in n2):
+            return True
+    b1, b2 = _char_bigrams(n1), _char_bigrams(n2)
+    if not b1 or not b2:
+        return False
+    return (len(b1 & b2) / len(b1 | b2)) >= th
+
+
 def dedup_and_quota(items: list, cfg: dict) -> list:
     items.sort(key=lambda x: (-x['score'], x['date'], x['clock']))
     min_score = float(cfg.get('min_score', 6.5))
-    jaccard_th = float(cfg.get('dedup_jaccard_threshold', 0.45))
+    jaccard_th = min(float(cfg.get('dedup_jaccard_threshold', 0.36)), 0.32)
     kept = []
 
     for it in items:
         if it['score'] < min_score:
             continue
         if cfg.get('topic_dedup', True):
-            t1 = set(re.findall(r'[\u4e00-\u9fff]{2}|[A-Za-z0-9]{2,}', it['title']))
             merged = False
             for ex in kept:
-                t2 = set(re.findall(r'[\u4e00-\u9fff]{2}|[A-Za-z0-9]{2,}', ex['title']))
-                if t1 and t2 and len(t1 & t2) / len(t1 | t2) >= jaccard_th:
+                if _is_same_topic(it['title'], ex['title'], jaccard_th):
                     for s in it['sources']:
                         if s not in ex['sources']:
                             ex['sources'].append(s)
-                    ex['score'] = round(min(10.0, ex['score'] + 0.3), 1)
+                    ex['score'] = round(min(10.0, ex['score'] + 0.2), 1)
                     merged = True
                     break
             if merged:
@@ -182,7 +252,7 @@ def write_digest_md(path: str, today_str: str, hours: int, items: list):
     lines = [
         f"# 抖闻工坊 · Horizon 每日实时核验简报 ({today_str})",
         "",
-        f"> 抓取窗口：最近 {hours} 小时 | 精选条数：{len(items)} 条（已按四大板块配额与同题去重）",
+        f"> 抓取窗口：最近 {hours} 小时 | 精选条数：{len(items)} 条（已强化同题去重与合规防误导标注）",
         ""
     ]
     for idx, it in enumerate(items, 1):
@@ -246,9 +316,6 @@ def main():
     write_digest_md(md_path, today_str, hours, result)
 
     print(f"[OK] {today_str} 采集完成：原始 {len(all_items)} 条 -> 去重配额后 {len(result)} 条")
-    print(f"     - JSON:   {args.output}")
-    print(f"     - JS自动加载: {js_path}")
-    print(f"     - 核验简报: {md_path}")
 
 
 if __name__ == '__main__':
