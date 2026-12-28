@@ -832,6 +832,7 @@
 
       const HORIZON_LIVE = (typeof window !== 'undefined' && window.HORIZON_LATEST_NEWS && Array.isArray(window.HORIZON_LATEST_NEWS.items) && window.HORIZON_LATEST_NEWS.items.length > 0) ? window.HORIZON_LATEST_NEWS : null;
       const TODAY_DATE = (HORIZON_LIVE && /^\d{4}-\d{2}-\d{2}$/.test(HORIZON_LIVE.date || '')) ? HORIZON_LIVE.date : '2026-12-25';
+      const YESTERDAY_DATE = (() => { const d = new Date(TODAY_DATE + 'T00:00:00'); d.setDate(d.getDate() - 1); return d.toISOString().slice(0, 10); })();
 
       // ==================== 1. 19大公开采集源（聚焦民生、社会、金融投资、深度冷门） ====================
       const SOURCE_CATALOG = [
@@ -1682,7 +1683,7 @@
         const list = state.news.filter(item => {
           if (f.exactDate) {
             if (item.date !== f.exactDate) return false;
-          } else if (f.dateRange === '2026-12-25' || f.dateRange === '2026-12-24') {
+          } else if (f.dateRange === TODAY_DATE || f.dateRange === YESTERDAY_DATE) {
             if (item.date !== f.dateRange) return false;
           } else if (f.dateRange === 'recent3') {
             if (item.date < '2026-12-23') return false;
@@ -1806,8 +1807,8 @@
 
         const dateDesc = state.filters.exactDate
           ? `指定日期 ${state.filters.exactDate}`
-          : state.filters.dateRange === TODAY_DATE ? '今日 (2026-12-25)'
-          : state.filters.dateRange === '2026-12-24' ? '昨日 (2026-12-24)'
+          : state.filters.dateRange === TODAY_DATE ? `今日 (${TODAY_DATE})`
+          : state.filters.dateRange === YESTERDAY_DATE ? `昨日 (${YESTERDAY_DATE})`
           : state.filters.dateRange === 'recent3' ? '近3天'
           : '全部日期';
         document.getElementById('filterSummaryHint').textContent = `${dateDesc} · 命中 ${filtered.length} / ${state.news.length} 条`;
@@ -4158,10 +4159,21 @@
             horizonScore: Number(it.score) || 7.5,
             score: 0
           }));
-          state.news = [...liveItems, ...state.news.filter(n => !String(n.id || '').startsWith('hz_live_'))];
+          state.news = liveItems; if (liveItems.length) state.activeNewsId = liveItems[0].id;
           state.poster.posterDate = TODAY_DATE;
           const badge = document.querySelector('header .bg-emerald-50');
           if (badge) badge.textContent = '● Horizon实时 ' + TODAY_DATE;
+        const wdNames = ['周日','周一','周二','周三','周四','周五','周六'];
+        const todayWd = wdNames[new Date(TODAY_DATE + 'T00:00:00').getDay()] || '';
+        const mmddToday = TODAY_DATE.slice(5), mmddYest = YESTERDAY_DATE.slice(5);
+        if (badge) badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>Horizon实时 ${TODAY_DATE} ${todayWd}`;
+        const bT = document.querySelector('.drange-btn[data-drange="2026-12-25"]');
+        if (bT) { bT.dataset.drange = TODAY_DATE; bT.textContent = `今日 (${mmddToday})`; }
+        const bY = document.querySelector('.drange-btn[data-drange="2026-12-24"]');
+        if (bY) { bY.dataset.drange = YESTERDAY_DATE; bY.textContent = `昨日 (${mmddYest})`; }
+        const exIn = document.getElementById('exactDateInput'); if (exIn) exIn.max = TODAY_DATE;
+        const poIn = document.getElementById('posterDateInput'); if (poIn) poIn.value = TODAY_DATE;
+        const imIn = document.getElementById('impDate'); if (imIn) imIn.value = TODAY_DATE;
         }
         recomputeScores();
         bindEvents();
