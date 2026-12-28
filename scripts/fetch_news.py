@@ -117,7 +117,7 @@ def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
             or ''
         )
         title = MEDIA_SUFFIX_RE.sub('', raw_title).strip() or raw_title
-        title = re.sub(r'(#快讯|__[^_]+$|（编辑[:：][^）]+）|\(编辑[:：][^)]+\))', '', title).strip()
+        title = re.sub(r'(#快讯|__[^_]+$|（编辑[:：][^）]+）|\(编辑[:：][^)]+\)|\s*[-—–]\s*https?://\S+$|\|[^|]+_新浪新闻.*$)', '', title).strip()
         if ROUNDUP_RE.search(title):
             continue
         link = (node.findtext('link') or '').strip()
@@ -170,7 +170,7 @@ def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
         )
         items.append({
             'title': title,
-            'shortTitle': title[:32] + ('…' if len(title) > 32 else ''),
+            'shortTitle': title,
             'category': profile,
             'impact': impact,
             'sources': [src['name']],
