@@ -2674,10 +2674,14 @@
         };
 
         // 固定抖音 9:16 高清竖屏画幅 (1080x1920)
-        canvas.width = 1080;
-        canvas.height = 1920;
-        const W = canvas.width;
-        const H = canvas.height;
+        const W = 1080;
+        const H = 1920;
+        const RENDER_SCALE = 1440 / 1080;
+        canvas.width = Math.round(W * RENDER_SCALE);
+        canvas.height = Math.round(H * RENDER_SCALE);
+        ctx.setTransform(RENDER_SCALE, 0, 0, RENDER_SCALE, 0, 0);
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
 
         // 抖音真实安全区边界：顶部 12% (234px)，底部 23.5% (454px)，左侧 62px，右侧避让互动区 138px
         const safeTop = 234;
@@ -2686,12 +2690,12 @@
         const padRight = 138;
         const contentW = W - padLeft - padRight;
 
-        const serifFamily = '"Songti SC", "STSong", "Noto Serif SC", "SimSun", Georgia, serif';
-        const sansFamily = '"PingFang SC", "Microsoft YaHei", "Inter", sans-serif';
+        const serifFamily = '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Heiti SC", sans-serif';
+        const sansFamily = '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif';
 
         const themes = {
           purewhite: {
-            bg: '#fdfdfd', bgTop: '#f6f7fa', title: '#111827', sub: '#64748b', body: '#1f2937',
+            bg: '#fdfdfd', bgTop: '#f6f7fa', title: '#09090b', sub: '#475569', body: '#111827',
             hi: '#c81e1e', line: '#e5e7eb', softLine: '#f1f5f9', muted: '#64748b',
             pillBg: '#fef2f2', pillText: '#b91c1c', metaBg: '#f8fafc', metaBorder: '#e2e8f0',
             quoteBg: '#fff7f7', quoteBorder: '#fecaca', isDark: false
@@ -2763,7 +2767,7 @@
 
           // 2) 主标题 + 副标题（左侧标志性红竖条）
           const titleSize = 54;
-          const titleFont = `800 ${titleSize}px ${serifFamily}`;
+          const titleFont = `900 ${titleSize}px ${serifFamily}`;
           const titleX = padLeft + 24;
           const titleBoxW = contentW - 24;
           const blockTopY = y - titleSize * 0.82;
@@ -2801,7 +2805,7 @@
           // 3) 预计算底部「每日生活小贴士」卡片高度，精准铺满剩余安全区
           const tipObj = getDailyHealthTipObj();
           const tipFontSize = 25;
-          const tipFontReg = `500 ${tipFontSize}px ${serifFamily}`;
+          const tipFontReg = `600 ${tipFontSize}px ${serifFamily}`;
           const tipFontBold = `800 ${tipFontSize}px ${serifFamily}`;
           const tipPadX = 22;
           const tipPadY = 16;
@@ -2822,11 +2826,11 @@
 
           const numColW = 46;
           const itemTextW = contentW - numColW;
-          let bodySize = rawItems.length <= 5 ? 36 : rawItems.length <= 8 ? 33 : rawItems.length <= 10 ? 30 : rawItems.length <= 12 ? 28 : 25;
+          let bodySize = rawItems.length <= 5 ? 38 : rawItems.length <= 8 ? 35 : rawItems.length <= 10 ? 32 : rawItems.length <= 12 ? 30 : 27;
           let bodyFontReg, bodyFontBold, itemBlocks, totalLines, itemGap, lineH;
 
           for (let attempt = 0; attempt < 10; attempt++) {
-            bodyFontReg = `500 ${bodySize}px ${serifFamily}`;
+            bodyFontReg = `600 ${bodySize}px ${serifFamily}`;
             bodyFontBold = `800 ${bodySize}px ${serifFamily}`;
             itemBlocks = rawItems.map(it => ({ num: it.num, lines: wrapRichLines(ctx, it.text, itemTextW, bodyFontReg, bodyFontBold) }));
             totalLines = itemBlocks.reduce((s, b) => s + b.lines.length, 0);
@@ -3040,8 +3044,8 @@
             y += 46;
           }
 
-          const titleSize = 46;
-          const titleFont = `800 ${titleSize}px ${serifFamily}`;
+          const titleSize = 50;
+          const titleFont = `900 ${titleSize}px ${serifFamily}`;
           const titleX = padLeft + 22;
           const titleBoxW = contentW - 22;
           const tTop = y - titleSize * 0.82;
@@ -3098,14 +3102,14 @@
           const mainParas = quoteIdx >= 0 ? rawParas.slice(0, quoteIdx) : rawParas;
           const quotePara = quoteIdx >= 0 ? rawParas.slice(quoteIdx).join(' ').replace(/^为什么和你有关[：:]?\s*/, '') : '';
 
-          let bodySize = 34;
+          let bodySize = 38;
           let bodyFontReg, bodyFontBold, mainItems, quoteLines, lineStep, quoteBoxH;
           const qPadX = 24, qPadY = 18, qHeaderH = 32;
 
           for (let attempt = 0; attempt < 8; attempt++) {
-            bodyFontReg = `500 ${bodySize}px ${serifFamily}`;
+            bodyFontReg = `600 ${bodySize}px ${serifFamily}`;
             bodyFontBold = `800 ${bodySize}px ${serifFamily}`;
-            lineStep = Math.round(bodySize * 1.56);
+            lineStep = Math.round(bodySize * 1.60);
             mainItems = mainParas.map(p => {
               const isBullet = /^[•▪\-]\s*/.test(p);
               const cleanP = p.replace(/^[•▪\-]\s*/, '');
@@ -3116,7 +3120,7 @@
             quoteLines = quotePara ? wrapRichLines(ctx, quotePara, contentW - qPadX * 2 - 8, bodyFontReg, bodyFontBold) : [];
             quoteBoxH = quoteLines.length ? (qHeaderH + quoteLines.length * Math.round(bodySize * 1.48) + qPadY * 2 - 8) : 0;
             const totalH = totalMainLines * lineStep + Math.max(0, mainItems.length - 1) * 10 + (quoteBoxH ? quoteBoxH + 22 : 0);
-            if (totalH <= availH || bodySize <= 23) {
+            if (totalH <= availH || bodySize <= 26) {
               if (totalMainLines > 0 && totalH < availH * 0.78) {
                 const extraPerLine = Math.min(18, Math.floor((availH * 0.85 - totalH) / totalMainLines));
                 lineStep += extraPerLine;
