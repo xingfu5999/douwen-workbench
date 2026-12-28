@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T15:43:26.359722+08:00",
+  "generated_at": "2026-12-28T16:06:27.221527+08:00",
   "hours": 24,
-  "total_raw": 221,
+  "total_raw": 253,
   "count": 16,
   "items": [
     {
@@ -28,13 +28,56 @@
       ]
     },
     {
+      "title": "A股早盘走势分化，创业板50指数上涨0.73%，1只相关ETF半日成交超9亿元",
+      "shortTitle": "A股早盘走势分化，创业板50指数上涨0.73%，1只相关ETF半…",
+      "category": "金融投资",
+      "impact": "影响A股/理财",
+      "sources": [
+        "财联社/一财重磅"
+      ],
+      "date": "2026-12-28",
+      "clock": "13:47",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50NkRGb2lfYTczbmJheFBEcjdDcFk1anN6dVE5MkNNeHk1TkFvM2hCdnZwY2tlVWRFVFk5blIzc2Q2M0hKVU41VWgzUHU0ajc3V1NOLVhqdHNxSGcyd2tiLWJjb1RaZw?oc=5",
+      "summary": "A股早盘走势分化，创业板50指数上涨0.73%，1只相关ETF半日成交超9亿元 东方财富",
+      "facts": [
+        "A股早盘走势分化，创业板50指数上涨0.73%，1只相关ETF半日成交超9亿元（原始出处：财联社/一财重磅，首发时间：2026-12-28 13:47）"
+      ],
+      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
+      "score": 9.6,
+      "tags": [
+        "金融投资",
+        "财联社/一财重磅"
+      ]
+    },
+    {
+      "title": "美债逼近41万亿美元，2026财年国债利息支出达1.05万亿，已超过国防开支",
+      "shortTitle": "美债逼近41万亿美元，2026财年国债利息支出达1.05万亿，已…",
+      "category": "冷门信息差",
+      "impact": "大众易忽略",
+      "sources": [
+        "部委重磅数据与政策"
+      ],
+      "date": "2026-12-28",
+      "clock": "14:45",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tQ0RnMjg3S000YmZidENNamtsN0kxOEcwb3ZuS2MzNVNWRHphQ08wVFp4cXhHeWJNSjNWQWNfbXlDMTdIMnhmNmRMdWs0UTFCYlVwcVlLcUppWTBFNTg0UjlpWEM?oc=5",
+      "summary": "美债逼近41万亿美元，2026财年国债利息支出达1.05万亿，已超过国防开支 中新经纬",
+      "facts": [
+        "美债逼近41万亿美元，2026财年国债利息支出达1.05万亿，已超过国防开支（原始出处：部委重磅数据与政策，首发时间：2026-12-28 14:45）"
+      ],
+      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
+      "score": 9.6,
+      "tags": [
+        "冷门信息差",
+        "部委重磅数据与政策"
+      ]
+    },
+    {
       "title": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分",
       "shortTitle": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分",
       "category": "民生切身",
       "impact": "民生保障/出行",
       "sources": [
-        "央媒民生新规",
-        "中新网即时"
+        "央媒民生新规"
       ],
       "date": "2026-12-27",
       "clock": "16:34",
@@ -44,7 +87,7 @@
         "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分（原始出处：央媒民生新规，首发时间：2026-12-27 16:34）"
       ],
       "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 10.0,
+      "score": 9.8,
       "tags": [
         "民生切身",
         "央媒民生新规"
@@ -139,25 +182,47 @@
       ]
     },
     {
-      "title": "A股成交额，再创年内新低！“率先回踩”的创业板，今天率先止跌了",
-      "shortTitle": "A股成交额，再创年内新低！“率先回踩”的创业板，今天率先止跌了",
-      "category": "金融投资",
-      "impact": "影响A股/理财",
+      "title": "雅培宣布召回：52批次治疗用营养品存在变质风险，主要销售给医院、养老院和医疗中心等机构客户",
+      "shortTitle": "雅培宣布召回：52批次治疗用营养品存在变质风险，主要销售给医院、…",
+      "category": "民生切身",
+      "impact": "民生保障/出行",
       "sources": [
-        "财联社/一财重磅"
+        "全国民生与消费"
       ],
-      "date": "2026-12-28",
-      "clock": "15:29",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QbHpKMmg3YjE5R3FKVkVPYUFzaExOVG1DUGpGaVE1cUswbmM5dlduTXJQLTFzUWxodzNoZ3o0U2ZGdU1JVTNJcnE2TjEzeDB5blRPT251TDZTTnhWcXh5Ykx0M3kwQQ?oc=5",
-      "summary": "A股成交额，再创年内新低！“率先回踩”的创业板，今天率先止跌了 www.mrjjxw.com",
+      "date": "2026-12-27",
+      "clock": "16:26",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mR0FVd3FkbnRCWGtveVNIQktueUd0LXNKeDN0QXJFalNnWmFxYVdRay13ZjYtX0xsOTFOSWhKTTJmZFRIaVkxUlIzZlpWeEl6N0tQYWdRRFhqMUJ0a1pGSg?oc=5",
+      "summary": "雅培宣布召回：52批次治疗用营养品存在变质风险，主要销售给医院、养老院和医疗中心等机构客户 ThePaper.cn",
       "facts": [
-        "A股成交额，再创年内新低！“率先回踩”的创业板，今天率先止跌了（原始出处：财联社/一财重磅，首发时间：2026-12-28 15:29）"
+        "雅培宣布召回：52批次治疗用营养品存在变质风险，主要销售给医院、养老院和医疗中心等机构客户（原始出处：全国民生与消费，首发时间：2026-12-27 16:26）"
       ],
       "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.4,
+      "score": 9.2,
       "tags": [
-        "金融投资",
-        "财联社/一财重磅"
+        "民生切身",
+        "全国民生与消费"
+      ]
+    },
+    {
+      "title": "明天起，“短途蹭饭商务座”将成历史，新规实施前不少网友上车体验：33元车票能免费吃49元盒饭，工作人员还赠送眼罩、耳机等旅行用品",
+      "shortTitle": "明天起，“短途蹭饭商务座”将成历史，新规实施前不少网友上车体验：…",
+      "category": "民生切身",
+      "impact": "民生保障/出行",
+      "sources": [
+        "全国民生与消费"
+      ],
+      "date": "2026-12-27",
+      "clock": "17:32",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UjViN0o1dXZGQWRNS2JNcnFkSFplcF85aWtMYTVWNjlyTDd4aW81Wjg4NTVkX3JIb19lWW95QmlRVTM0TkdrT1BFNml6VzN4QjdqVi1HTnc1eHp5QnhzeA?oc=5",
+      "summary": "明天起，“短途蹭饭商务座”将成历史，新规实施前不少网友上车体验：33元车票能免费吃49元盒饭，工作人员还赠送眼罩、耳机等旅行用品 ThePaper.cn",
+      "facts": [
+        "明天起，“短途蹭饭商务座”将成历史，新规实施前不少网友上车体验：33元车票能免费吃49元盒饭，工作人员还赠送眼罩、耳机等旅行用品（原始出处：全国民生与消费，首发时间：2026-12-27 17:32）"
+      ],
+      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
+      "score": 9.2,
+      "tags": [
+        "民生切身",
+        "全国民生与消费"
       ]
     },
     {
@@ -198,7 +263,7 @@
         "官方通报“员工脚踩传送带上已洗净的胡萝卜”：涉事批次胡萝卜已全部封存，作无害化处理，未流入市场，企业已对涉事人员作出处理（原始出处：全网权威热点，首发时间：2026-12-27 21:15）"
       ],
       "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.4,
+      "score": 9.2,
       "tags": [
         "社会热点",
         "全网权威热点"
@@ -290,72 +355,6 @@
       "tags": [
         "冷门信息差",
         "硬科技与产业拐点"
-      ]
-    },
-    {
-      "title": "为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？",
-      "shortTitle": "为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？",
-      "category": "冷门信息差",
-      "impact": "大众易忽略",
-      "sources": [
-        "硬科技与产业拐点"
-      ],
-      "date": "2026-12-27",
-      "clock": "19:30",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KQ2xpRzZ2Q3VPOEQtaTlId1oyeUU5eE9wTGdPeGZaYnVpM0NhQUJ2Z1hOT3VhZ0hlaUVqUHp4eklnRkdHTzI0N25tY01tQ3hublNsS2xoMnpldHRSdkExSw?oc=5",
-      "summary": "为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？ ThePaper.cn",
-      "facts": [
-        "为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？（原始出处：硬科技与产业拐点，首发时间：2026-12-27 19:30）"
-      ],
-      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.1,
-      "tags": [
-        "冷门信息差",
-        "硬科技与产业拐点"
-      ]
-    },
-    {
-      "title": "哪些职业资格证书可享个税专项附加扣除",
-      "shortTitle": "哪些职业资格证书可享个税专项附加扣除",
-      "category": "民生切身",
-      "impact": "民生保障/出行",
-      "sources": [
-        "央媒民生新规"
-      ],
-      "date": "2026-12-28",
-      "clock": "06:38",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OcnhCbkpGTE5YN3hCUHRDbXYyajVIWkhUM3BVZElWUFN5UzVPZHFFbFdZNDd1ak9udjktdmxIYXJ0TlRLVG5yX2VqUDBaMkpSVjZ2UkF1ZlhabHBBOXJMMmVvOWJXS2xi?oc=5",
-      "summary": "哪些职业资格证书可享个税专项附加扣除 中国新闻网",
-      "facts": [
-        "哪些职业资格证书可享个税专项附加扣除（原始出处：央媒民生新规，首发时间：2026-12-28 06:38）"
-      ],
-      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.1,
-      "tags": [
-        "民生切身",
-        "央媒民生新规"
-      ]
-    },
-    {
-      "title": "事关医保、税费、汽车 这些新规1月1日起实施",
-      "shortTitle": "事关医保、税费、汽车 这些新规1月1日起实施",
-      "category": "民生切身",
-      "impact": "民生保障/出行",
-      "sources": [
-        "央媒民生新规"
-      ],
-      "date": "2026-12-28",
-      "clock": "07:44",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51NkJTbG1vVGlaZC04Y3NTMzRlZ01mWGRxQUhZUFN4SEVHS1lKb1pTSHNOVjNMTUs2UFRQanNRYzk3cVg4VXVjNlBMSjUybEtFVmpJRDJLZndlcUtPRnRmeG84Z01RMWZX?oc=5",
-      "summary": "事关医保、税费、汽车 这些新规1月1日起实施 中国新闻网",
-      "facts": [
-        "事关医保、税费、汽车 这些新规1月1日起实施（原始出处：央媒民生新规，首发时间：2026-12-28 07:44）"
-      ],
-      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.1,
-      "tags": [
-        "民生切身",
-        "央媒民生新规"
       ]
     }
   ]
