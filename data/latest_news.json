@@ -1,32 +1,10 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T16:07:34.488161+08:00",
+  "generated_at": "2026-12-28T17:22:27.079566+08:00",
   "hours": 24,
-  "total_raw": 251,
+  "total_raw": 258,
   "count": 16,
   "items": [
-    {
-      "title": "A股年末迎来分红潮 全年规模突破2.5万亿元 上市公司现金分红规模已连续第五年站上2万亿元台阶",
-      "shortTitle": "A股年末迎来分红潮 全年规模突破2.5万亿元 上市公司现金分红规模已连续第五年站上2万亿元台阶",
-      "category": "金融投资",
-      "impact": "影响A股/理财",
-      "sources": [
-        "财联社/一财重磅"
-      ],
-      "date": "2026-12-28",
-      "clock": "03:46",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JQ2lJWnQwZ3hVZk5heHlpZml2ajVBRlMwMmhSVXIyTzMza29oWTAyd2FuQjNjRG00M0RtMldLZ29oRjUtdXpjYnluZFM2NUp6RGJwRHJmdzlvQ2pSd20zWUVB?oc=5",
-      "summary": "A股年末迎来分红潮 全年规模突破2.5万亿元 上市公司现金分红规模已连续第五年站上2万亿元台阶 证券之星",
-      "facts": [
-        "A股年末迎来分红潮 全年规模突破2.5万亿元 上市公司现金分红规模已连续第五年站上2万亿元台阶（原始出处：财联社/一财重磅，首发时间：2026-12-28 03:46）"
-      ],
-      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.6,
-      "tags": [
-        "金融投资",
-        "财联社/一财重磅"
-      ]
-    },
     {
       "title": "A股早盘走势分化，创业板50指数上涨0.73%，1只相关ETF半日成交超9亿元",
       "shortTitle": "A股早盘走势分化，创业板50指数上涨0.73%，1只相关ETF半日成交超9亿元",
@@ -47,50 +25,6 @@
       "tags": [
         "金融投资",
         "财联社/一财重磅"
-      ]
-    },
-    {
-      "title": "美债逼近41万亿美元，2026财年国债利息支出达1.05万亿，已超过国防开支",
-      "shortTitle": "美债逼近41万亿美元，2026财年国债利息支出达1.05万亿，已超过国防开支",
-      "category": "冷门信息差",
-      "impact": "大众易忽略",
-      "sources": [
-        "部委重磅数据与政策"
-      ],
-      "date": "2026-12-28",
-      "clock": "14:45",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tQ0RnMjg3S000YmZidENNamtsN0kxOEcwb3ZuS2MzNVNWRHphQ08wVFp4cXhHeWJNSjNWQWNfbXlDMTdIMnhmNmRMdWs0UTFCYlVwcVlLcUppWTBFNTg0UjlpWEM?oc=5",
-      "summary": "美债逼近41万亿美元，2026财年国债利息支出达1.05万亿，已超过国防开支 中新经纬",
-      "facts": [
-        "美债逼近41万亿美元，2026财年国债利息支出达1.05万亿，已超过国防开支（原始出处：部委重磅数据与政策，首发时间：2026-12-28 14:45）"
-      ],
-      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.6,
-      "tags": [
-        "冷门信息差",
-        "部委重磅数据与政策"
-      ]
-    },
-    {
-      "title": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分",
-      "shortTitle": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分",
-      "category": "民生切身",
-      "impact": "民生保障/出行",
-      "sources": [
-        "央媒民生新规"
-      ],
-      "date": "2026-12-27",
-      "clock": "16:34",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJN18tY1Z0NlZtOEN5QTZvQVF5VnB6MzZGMTh5MnlOUUxyVzRuTUV5bWE3VEhCTVByQmVtX2NoTlprU0FzVGRoQXhla2l3dnF0UTZrOGtlQVNVbmJyRmhRaQ?oc=5",
-      "summary": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分 ThePaper.cn",
-      "facts": [
-        "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分（原始出处：央媒民生新规，首发时间：2026-12-27 16:34）"
-      ],
-      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.8,
-      "tags": [
-        "民生切身",
-        "央媒民生新规"
       ]
     },
     {
@@ -182,25 +116,25 @@
       ]
     },
     {
-      "title": "雅培宣布召回：52批次治疗用营养品存在变质风险，主要销售给医院、养老院和医疗中心等机构客户",
-      "shortTitle": "雅培宣布召回：52批次治疗用营养品存在变质风险，主要销售给医院、养老院和医疗中心等机构客户",
-      "category": "民生切身",
-      "impact": "民生保障/出行",
+      "title": "缩量919 亿！超 3300 股下跌，资金为何从黄金流向核聚变？|科创50 指数|创业板指|深成指|沪指|秦川机床",
+      "shortTitle": "缩量919 亿！超 3300 股下跌，资金为何从黄金流向核聚变？|科创50 指数|创业板指|深成指|沪指|秦川机床",
+      "category": "金融投资",
+      "impact": "影响A股/理财",
       "sources": [
-        "全国民生与消费"
+        "财联社/一财重磅"
       ],
-      "date": "2026-12-27",
-      "clock": "16:26",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mR0FVd3FkbnRCWGtveVNIQktueUd0LXNKeDN0QXJFalNnWmFxYVdRay13ZjYtX0xsOTFOSWhKTTJmZFRIaVkxUlIzZlpWeEl6N0tQYWdRRFhqMUJ0a1pGSg?oc=5",
-      "summary": "雅培宣布召回：52批次治疗用营养品存在变质风险，主要销售给医院、养老院和医疗中心等机构客户 ThePaper.cn",
+      "date": "2026-12-28",
+      "clock": "15:02",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zNEdGb1NmMlNTWDBaX25ISHR5RUU0ZklwSnl1TFNBZlp5TF9XTDA2M2pSUnJiVFkxUEtyX2pta0U5XzJnYjhEeXBWOUtTaW9wUm5Qc1lFVWotc1FPUVQ1WVVqVQ?oc=5",
+      "summary": "缩量919 亿！超 3300 股下跌，资金为何从黄金流向核聚变？|科创50 指数|创业板指|深成指|沪指|秦川机床|天融信_新浪新闻 新浪网",
       "facts": [
-        "雅培宣布召回：52批次治疗用营养品存在变质风险，主要销售给医院、养老院和医疗中心等机构客户（原始出处：全国民生与消费，首发时间：2026-12-27 16:26）"
+        "缩量919 亿！超 3300 股下跌，资金为何从黄金流向核聚变？|科创50 指数|创业板指|深成指|沪指|秦川机床（原始出处：财联社/一财重磅，首发时间：2026-12-28 15:02）"
       ],
       "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.2,
+      "score": 9.4,
       "tags": [
-        "民生切身",
-        "全国民生与消费"
+        "金融投资",
+        "财联社/一财重磅"
       ]
     },
     {
@@ -248,28 +182,6 @@
       ]
     },
     {
-      "title": "官方通报“员工脚踩传送带上已洗净的胡萝卜”：涉事批次胡萝卜已全部封存，作无害化处理，未流入市场，企业已对涉事人员作出处理",
-      "shortTitle": "官方通报“员工脚踩传送带上已洗净的胡萝卜”：涉事批次胡萝卜已全部封存，作无害化处理，未流入市场，企业已对涉事人员作出处理",
-      "category": "社会热点",
-      "impact": "影响钱包/物价",
-      "sources": [
-        "全网权威热点"
-      ],
-      "date": "2026-12-27",
-      "clock": "21:15",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xdWpLc3ptZnFxeUN1UUw2aC1YWjJnd0VjSW1pMHJURV8tLUs5bTc1akpRRWFXclBoaUp5MWtoVkVFWUZTUThtb1RvMG56bWNLZTN2OUlXanVBcVQ2Zng2bA?oc=5",
-      "summary": "官方通报“员工脚踩传送带上已洗净的胡萝卜”：涉事批次胡萝卜已全部封存，作无害化处理，未流入市场，企业已对涉事人员作出处理 ThePaper.cn",
-      "facts": [
-        "官方通报“员工脚踩传送带上已洗净的胡萝卜”：涉事批次胡萝卜已全部封存，作无害化处理，未流入市场，企业已对涉事人员作出处理（原始出处：全网权威热点，首发时间：2026-12-27 21:15）"
-      ],
-      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.2,
-      "tags": [
-        "社会热点",
-        "全网权威热点"
-      ]
-    },
-    {
       "title": "“上面有人检查，让我把门关了，刚才通知的”，央视曝光：突击检查前总有人通风报信",
       "shortTitle": "“上面有人检查，让我把门关了，刚才通知的”，央视曝光：突击检查前总有人通风报信",
       "category": "社会热点",
@@ -292,19 +204,41 @@
       ]
     },
     {
-      "title": "“打铁花演员表演时着火跳湖”，当地通报：演员对蓑衣进行湿化处理，并在服装内部增设隔热防护层，现场未发生受伤情况",
-      "shortTitle": "“打铁花演员表演时着火跳湖”，当地通报：演员对蓑衣进行湿化处理，并在服装内部增设隔热防护层，现场未发生受伤情况",
+      "title": "网传金晨、王楚然团队“互撕”，圈内导演晒双方经纪人朋友圈辟谣：我怎么没看到呢？",
+      "shortTitle": "网传金晨、王楚然团队“互撕”，圈内导演晒双方经纪人朋友圈辟谣：我怎么没看到呢？",
+      "category": "民生切身",
+      "impact": "民生保障/出行",
+      "sources": [
+        "全国民生与消费"
+      ],
+      "date": "2026-12-27",
+      "clock": "21:32",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02anR5Vm1BRkhFQkJMclIwcjBpR3B5SmtNWGRJc2RJeFE5VURrMWJJRENZX2tKXzVVNzZYdlVBQm1lTlhkazV2NThLdTFnNzItX3hpck9oSEVadXhIdFoyMA?oc=5",
+      "summary": "网传金晨、王楚然团队“互撕”，圈内导演晒双方经纪人朋友圈辟谣：我怎么没看到呢？ ThePaper.cn",
+      "facts": [
+        "网传金晨、王楚然团队“互撕”，圈内导演晒双方经纪人朋友圈辟谣：我怎么没看到呢？（原始出处：全国民生与消费，首发时间：2026-12-27 21:32）"
+      ],
+      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
+      "score": 9.2,
+      "tags": [
+        "民生切身",
+        "全国民生与消费"
+      ]
+    },
+    {
+      "title": "员工车间脚踩胡萝卜模仿“走秀”，官方通报：企业已对涉事人员作出处理，涉事批次胡萝卜已全部封存，未流入市场",
+      "shortTitle": "员工车间脚踩胡萝卜模仿“走秀”，官方通报：企业已对涉事人员作出处理，涉事批次胡萝卜已全部封存，未流入市场",
       "category": "社会热点",
       "impact": "影响钱包/物价",
       "sources": [
         "全网权威热点"
       ],
       "date": "2026-12-27",
-      "clock": "22:16",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yMUQzaG5kZ2VuMjktT1RCLXF4ZmFxMTU5QjRib1ZXTldmQzVBWHJMNDBnaHNlUjRZLXhwT2M1TThqTFVSV3JjRTVMQXRRTzJRR21yYW91SDZmWTkxN1k5Zw?oc=5",
-      "summary": "“打铁花演员表演时着火跳湖”，当地通报：演员对蓑衣进行湿化处理，并在服装内部增设隔热防护层，现场未发生受伤情况 ThePaper.cn",
+      "clock": "22:17",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVFWMFRVWmk5dVlKc1VDZ0NjQlN0OEJ5a0hCajhpN0xuVmlNSC1qWm82anpDVnNTdWhhN0ItazcwQkJLOUZkU0Fha1l6YzV2TEJXR1VTOWJvbnI3dWJTSA?oc=5",
+      "summary": "员工车间脚踩胡萝卜模仿“走秀”，官方通报：企业已对涉事人员作出处理，涉事批次胡萝卜已全部封存，未流入市场 ThePaper.cn",
       "facts": [
-        "“打铁花演员表演时着火跳湖”，当地通报：演员对蓑衣进行湿化处理，并在服装内部增设隔热防护层，现场未发生受伤情况（原始出处：全网权威热点，首发时间：2026-12-27 22:16）"
+        "员工车间脚踩胡萝卜模仿“走秀”，官方通报：企业已对涉事人员作出处理，涉事批次胡萝卜已全部封存，未流入市场（原始出处：全网权威热点，首发时间：2026-12-27 22:17）"
       ],
       "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
       "score": 9.2,
@@ -314,25 +248,47 @@
       ]
     },
     {
-      "title": "证监会，最新发声，央行、财政部，重磅部署",
-      "shortTitle": "证监会，最新发声，央行、财政部，重磅部署",
-      "category": "冷门信息差",
-      "impact": "大众易忽略",
+      "title": "周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年",
+      "shortTitle": "周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年",
+      "category": "社会热点",
+      "impact": "影响钱包/物价",
       "sources": [
-        "部委重磅数据与政策"
+        "全网权威热点"
       ],
       "date": "2026-12-27",
-      "clock": "17:38",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ubGU5anlQbXNuM1VWMUhKQjNUaVpNTTBZWHY1RVFRcWRtSzBCTjZ4S0hxbUJmQ3Bib1pZVk1xYktvUDBPalJ0Ty1Jc0JZOFZS?oc=5",
-      "summary": "证监会，最新发声，央行、财政部，重磅部署 凤凰网",
+      "clock": "22:38",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STlROWDJGc21YRUVrZlM0YzBMMEs3OWNJWWxncEt6RGFaM2pCNGk2eXpKSWdZSElON0tPb0pOVVBYa1lJZEdoU0xJOHcwV3FweWJnbXFJTlJCanlRRUJMWA?oc=5",
+      "summary": "周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年 ThePaper.cn",
       "facts": [
-        "证监会，最新发声，央行、财政部，重磅部署（原始出处：部委重磅数据与政策，首发时间：2026-12-27 17:38）"
+        "周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年（原始出处：全网权威热点，首发时间：2026-12-27 22:38）"
       ],
       "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
-      "score": 9.1,
+      "score": 9.2,
       "tags": [
-        "冷门信息差",
-        "部委重磅数据与政策"
+        "社会热点",
+        "全网权威热点"
+      ]
+    },
+    {
+      "title": "全国铁路正式实行 2027 年一季度列车运行图，T（特）K（快）高铁今日开跑",
+      "shortTitle": "全国铁路正式实行 2027 年一季度列车运行图，T（特）K（快）高铁今日开跑",
+      "category": "民生切身",
+      "impact": "民生保障/出行",
+      "sources": [
+        "全国民生与消费"
+      ],
+      "date": "2026-12-28",
+      "clock": "08:24",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZOHU5bEJiWVhHSG5MUV8wc0lsUjVNN1hXRjJvRkFlY3R6bEdaQlBBVGVLb2ZrTlR3NHBUc255eXFsM3FPUDNxRGdfVVd3ZVlyYmE5czROcFpxN2VMWWJBNm1YUHhpLXJLZVdHaVl3TFdkTktFOFVaWVdsSUtUeDQ?oc=5",
+      "summary": "全国铁路正式实行 2027 年一季度列车运行图，T（特）K（快）高铁今日开跑 新浪财经",
+      "facts": [
+        "全国铁路正式实行 2027 年一季度列车运行图，T（特）K（快）高铁今日开跑（原始出处：全国民生与消费，首发时间：2026-12-28 08:24）"
+      ],
+      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
+      "score": 9.2,
+      "tags": [
+        "民生切身",
+        "全国民生与消费"
       ]
     },
     {
@@ -349,6 +305,50 @@
       "summary": "新媒披露AI视频炒作危机，盗脸+AI改嘴型或成虚假信息新“模板” ThePaper.cn",
       "facts": [
         "新媒披露AI视频炒作危机，盗脸+AI改嘴型或成虚假信息新“模板”（原始出处：硬科技与产业拐点，首发时间：2026-12-27 19:08）"
+      ],
+      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
+      "score": 9.1,
+      "tags": [
+        "冷门信息差",
+        "硬科技与产业拐点"
+      ]
+    },
+    {
+      "title": "为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？",
+      "shortTitle": "为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？",
+      "category": "冷门信息差",
+      "impact": "大众易忽略",
+      "sources": [
+        "硬科技与产业拐点"
+      ],
+      "date": "2026-12-27",
+      "clock": "19:30",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KQ2xpRzZ2Q3VPOEQtaTlId1oyeUU5eE9wTGdPeGZaYnVpM0NhQUJ2Z1hOT3VhZ0hlaUVqUHp4eklnRkdHTzI0N25tY01tQ3hublNsS2xoMnpldHRSdkExSw?oc=5",
+      "summary": "为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？ ThePaper.cn",
+      "facts": [
+        "为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？（原始出处：硬科技与产业拐点，首发时间：2026-12-27 19:30）"
+      ],
+      "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
+      "score": 9.1,
+      "tags": [
+        "冷门信息差",
+        "硬科技与产业拐点"
+      ]
+    },
+    {
+      "title": "Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！",
+      "shortTitle": "Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！",
+      "category": "冷门信息差",
+      "impact": "大众易忽略",
+      "sources": [
+        "硬科技与产业拐点"
+      ],
+      "date": "2026-12-27",
+      "clock": "23:11",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5",
+      "summary": "Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！ 财联社",
+      "facts": [
+        "Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！（原始出处：硬科技与产业拐点，首发时间：2026-12-27 23:11）"
       ],
       "infoGap": "个人观察（非投资建议）：请点开原文核实具体适用范围、生效日期与官方限定条件。",
       "score": 9.1,
