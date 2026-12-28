@@ -1981,7 +1981,7 @@
 
       function buildDigestSlides(items) {
         const total = items.length;
-        const summaryLines = items.map((it, idx) => `${idx + 1}. ${it.shortTitle || it.title}`);
+        const summaryLines = items.map((it, idx) => `${idx + 1}. ${(it.title || it.shortTitle || '').replace(/\s*[-—–|｜]\s*https?:\/\/\S+$/i, '').replace(/\|[^|]+_新浪新闻.*$/, '').trim()}`);
         const summaryTitleVariants = [
           `必看！**${total}条高价值热点** 汇总`,
           `一图看懂 **${total}件民生与搞钱大事**`,
@@ -2016,7 +2016,7 @@
             publishClock: it.clock || '',
             sources: Array.isArray(it.sources) ? [...it.sources] : [],
             photoKey: matchNewsPhotoKey(it),
-            title: it.shortTitle || it.title, hook: '', body: detailBody
+            title: (it.title || it.shortTitle || '').replace(/\s*[-—–|｜]\s*https?:\/\/\S+$/i, '').replace(/\|[^|]+_新浪新闻.*$/, '').trim(), hook: '', body: detailBody
           });
         });
 
@@ -2829,22 +2829,22 @@
           let bodySize = rawItems.length <= 5 ? 38 : rawItems.length <= 8 ? 35 : rawItems.length <= 10 ? 32 : rawItems.length <= 12 ? 30 : 27;
           let bodyFontReg, bodyFontBold, itemBlocks, totalLines, itemGap, lineH;
 
-          for (let attempt = 0; attempt < 10; attempt++) {
+          for (let attempt = 0; attempt < 16; attempt++) {
             bodyFontReg = `600 ${bodySize}px ${serifFamily}`;
             bodyFontBold = `800 ${bodySize}px ${serifFamily}`;
             itemBlocks = rawItems.map(it => ({ num: it.num, lines: wrapRichLines(ctx, it.text, itemTextW, bodyFontReg, bodyFontBold) }));
             totalLines = itemBlocks.reduce((s, b) => s + b.lines.length, 0);
-            lineH = Math.round(bodySize * 1.38);
-            const minGap = Math.round(bodySize * 0.42);
+            lineH = Math.round(bodySize * (rawItems.length >= 8 ? 1.28 : 1.36));
+            const minGap = Math.round(bodySize * (rawItems.length >= 8 ? 0.28 : 0.40));
             const minNeeded = totalLines * lineH + Math.max(0, itemBlocks.length - 1) * minGap;
-            if (minNeeded <= availH || bodySize <= 20) {
+            if (minNeeded <= availH || bodySize <= 17) {
               const extra = Math.max(0, availH - totalLines * lineH);
               itemGap = itemBlocks.length > 1
-                ? Math.min(Math.round(bodySize * 1.15), Math.max(minGap, Math.floor(extra / (itemBlocks.length - 1))))
+                ? Math.min(Math.round(bodySize * 1.05), Math.max(minGap, Math.floor(extra / (itemBlocks.length - 1))))
                 : 0;
               break;
             }
-            bodySize -= 2;
+            bodySize -= 1.5;
           }
 
           for (let bi = 0; bi < itemBlocks.length; bi++) {
