@@ -2,82 +2,82 @@
 
 > 抓取窗口：最近 24 小时 | 精选条数：16 条（已强化同题去重与合规防误导标注）
 
-## 1. [民生切身] 新华健康丨医保政策“一站式落地” 基层医院打造“百元控慢病”支撑场景
-- **评分**：9.1/10 | **首发时间**：2026-12-28 14:44 | **来源**：新华社民生(GoogleNews)
-- **原文核验**：https://news.google.com/rss/articles/CBMigAFBVV95cUxPcU1fZ0Y4dEVqb2hTWXVIc0VRV1VhLTZldzlfSkhHVWdKYkJIS21HZVppUFROaFE1enRtV19uMW1ZVDlTZ1VQNWgyWGU2THY2alpUanM3cTNRYnBFa29rcjRGVTdfMXd5M3Vua1htdXN1eURtemNOQzFMUTdZYUhGeQ?oc=5
-- **客观摘要**：新华健康丨医保政策“一站式落地” 基层医院打造“百元控慢病”支撑场景 经济参考报
+## 1. [金融投资] A股年末迎来分红潮 全年规模突破2.5万亿元 上市公司现金分红规模已连续第五年站上2万亿元台阶
+- **评分**：9.6/10 | **首发时间**：2026-12-28 03:46 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JQ2lJWnQwZ3hVZk5heHlpZml2ajVBRlMwMmhSVXIyTzMza29oWTAyd2FuQjNjRG00M0RtMldLZ29oRjUtdXpjYnluZFM2NUp6RGJwRHJmdzlvQ2pSd20zWUVB?oc=5
+- **客观摘要**：A股年末迎来分红潮 全年规模突破2.5万亿元 上市公司现金分红规模已连续第五年站上2万亿元台阶 证券之星
 
-## 2. [金融投资] 12月28日央行开展560亿元隔夜逆回购操作（为操作额，非实际净投放）
-- **评分**：9.0/10 | **首发时间**：2026-12-28 10:09 | **来源**：中新网财经
-- **原文核验**：https://www.chinanews.com.cn/cj/2026/12-28/10755760.shtml
-- **客观摘要**：中新网12月28日电 据中国人民银行网站消息，2026年12月28日中国人民银行以固定利率、数量招标方式开展了560亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：
+## 2. [民生切身] 明起上海至北京更快了！京沪高铁一站直达，全程4小时08分
+- **评分**：10.0/10 | **首发时间**：2026-12-27 16:34 | **来源**：央媒民生新规 / 中新网即时
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJN18tY1Z0NlZtOEN5QTZvQVF5VnB6MzZGMTh5MnlOUUxyVzRuTUV5bWE3VEhCTVByQmVtX2NoTlprU0FzVGRoQXhla2l3dnF0UTZrOGtlQVNVbmJyRmhRaQ?oc=5
+- **客观摘要**：明起上海至北京更快了！京沪高铁一站直达，全程4小时08分 ThePaper.cn
 
-## 3. [金融投资] 国家统计局：经最终核实2025年GDP现价总量为1400573亿元
-- **评分**：9.2/10 | **首发时间**：2026-12-28 10:10 | **来源**：中新网财经 / 统计局/发改委(GoogleNews)
-- **原文核验**：https://www.chinanews.com.cn/cj/2026/12-28/10755777.shtml
-- **客观摘要**：中新网12月28日电 据国家统计局网站消息，国家统计局28日发布关于2025年国内生产总值最终核实的公告。按照我国国内生产总值(GDP)核算和数据发布制度规定，年度GDP核算包括初步核算和最终核实两个步骤。近日，根据国家统计局统计年报、财政部财政决算和有关部门年度财务资料等，国家统计局对2025年GDP数据进行了最终核
+## 3. [金融投资] 光大证券策略首席分析师张宇生：2027年市场的两条路径，关键差异在AI收入兑现与否
+- **评分**：9.4/10 | **首发时间**：2026-12-27 22:15 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nNEtkQl96bjZlNE15UEpnZnZmdFhhZjdKQTBnQS1sOVY2d0YzT2FqOUJCR0ZfOFJPZFFsZXZkcTRvd0txZTZJcXNaR0pPNXMtZks5RjlFTmQxTHhCU1lTMlp3?oc=5
+- **客观摘要**：光大证券策略首席分析师张宇生：2027年市场的两条路径，关键差异在AI收入兑现与否 手机网易网
 
-## 4. [冷门信息差] 2027年国家统计局主要统计信息发布日程表
-- **评分**：8.8/10 | **首发时间**：2026-12-28 09:34 | **来源**：统计局/发改委(GoogleNews)
-- **原文核验**：https://news.google.com/rss/articles/CBMidkFVX3lxTE9Bd1pSUDQ3UUtCalFhQmdPR3g4MmVsMHVPYVBmWS1abDV1djJSbDB5OFBlOGdsY1ZMMHJMSjFxZTJYeEdfd0tNdENqS0ZOUkp1SHdudXE4MlhQMjdGS2U5QmxsRERxTDZoTXYyLUt5MURyQ3E1bnc?oc=5
-- **客观摘要**：2027年国家统计局主要统计信息发布日程表 国家统计局
+## 4. [金融投资] 每经专访瑞银财富管理投资总监办公室李萌博士：美债收益率或已处峰值，2027年AI资本开支若放缓将间接利好黄金 - https://www.mrjjxw.com/
+- **评分**：9.4/10 | **首发时间**：2026-12-28 00:17 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FUHhSQnVOaTd1N1dBQWZ1SXFlQVRPYnZoLUFkX3Y5ZnE3Tm9FZ2ZCaGFOQkxfMC0xd0dRMjdpbE4zRk83bHRTU3BqeUVzQ2dCRm5DemlNaFd4U3VPWTExYk9WZ3RGQQ?oc=5
+- **客观摘要**：每经专访瑞银财富管理投资总监办公室李萌博士：美债收益率或已处峰值，2027年AI资本开支若放缓将间接利好黄金 https://www.mrjjxw.com/
 
-## 5. [金融投资] 国家统计局：2025年长三角区域发展指数为138.2 比2024年提高3.2
-- **评分**：9.0/10 | **首发时间**：2026-12-28 11:06 | **来源**：中新网财经 / 统计局/发改委(GoogleNews)
-- **原文核验**：https://www.chinanews.com.cn/cj/2026/12-28/10755823.shtml
-- **客观摘要**：中新网12月28日电 据国家统计局网站消息，2025年是“十四五”规划的收官之年，长三角三省一市系统推进《长江三角洲区域一体化发展规划纲要》、《长三角一体化发展规划“十四五”实施方案》等部署落实落地，紧扣一体化和高质量两个关键词，在区域协调、创新协同、基础设施联通、生态环境共保联治、公共服务共享等领域协力合作，区域一体
+## 5. [民生切身] 京沪高铁把时间标成价格：一等座一分钟三块，商务座十块五|全国铁路|中国|京沪高铁_新浪新闻
+- **评分**：9.4/10 | **首发时间**：2026-12-28 11:22 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtSndhVllwLUZDSjdvbzlENi1sVFU5Q0ZDS2hZOXBxcUNRTjZEX2pJejIwWnNVMVRpLV9IQ2pfQ1hSMkhFbkFOWndxN0RDZlV5WllIX1poUE1RU0lGMWdfOWQ3Yw?oc=5
+- **客观摘要**：京沪高铁把时间标成价格：一等座一分钟三块，商务座十块五|全国铁路|中国|京沪高铁_新浪新闻 新浪网
 
-## 6. [金融投资] 粤见先进制造：从工具到原生 AI重塑制造业生产逻辑
-- **评分**：8.8/10 | **首发时间**：2026-12-28 11:28 | **来源**：中新网财经
-- **原文核验**：https://www.chinanews.com.cn/cj/2026/12-28/10755866.shtml
-- **客观摘要**：中新网广州12月28日电 (记者 蔡敏婕)在广州，平均每7秒就有一台空调从位于南沙区的AI原生工厂下线，近两公里的产线贯通铜管加工、整机装配、成品入库与发货全流程；实验室里，智算平台把新药苗头化合物筛选周期从传统12至18个月压缩至1至3个月；服装产业链上，不少中小工厂依托链主企业开放的数字化工具，由被动接单转向数据驱
+## 6. [民生切身] 上海打车新规一周：近7000人考“人证”，有司机日赚1300元，人民日报：必须直面各方诉求
+- **评分**：9.4/10 | **首发时间**：2026-12-28 11:48 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXMENCUEpxRWxVd2YwSUxhYmhIbmFETHp2M3p5Z1ltWWNWYlZoRjRxZ0RtVGFJY0dnU0tIcXBWNFZzb2tQdTE1Unk4N1JEMUJLZVR6OU1MNE5lRV9Pek1qektIYWZuZw?oc=5
+- **客观摘要**：上海打车新规一周：近7000人考“人证”，有司机日赚1300元，人民日报：必须直面各方诉求 东方财富
 
-## 7. [社会热点] 山东首趟直达香港高铁列车开行 鲁港实现高铁直通
-- **评分**：8.8/10 | **首发时间**：2026-12-28 13:39 | **来源**：中新网即时
-- **原文核验**：https://www.chinanews.com.cn/sh/2026/12-28/10755905.shtml
-- **客观摘要**：中新网青岛12月28日电 (张孝鹏)28日6时56分，G870次列车从青岛站始发开往香港。这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通。G870(济南西站变更为G871)次列车全程运行13小时14分，当日20时10分抵达香港西九龙站；返程G872(济南西站变更为G869)次列车9时40分自香港
+## 7. [金融投资] A股成交额，再创年内新低！“率先回踩”的创业板，今天率先止跌了
+- **评分**：9.4/10 | **首发时间**：2026-12-28 15:29 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QbHpKMmg3YjE5R3FKVkVPYUFzaExOVG1DUGpGaVE1cUswbmM5dlduTXJQLTFzUWxodzNoZ3o0U2ZGdU1JVTNJcnE2TjEzeDB5blRPT251TDZTTnhWcXh5Ykx0M3kwQQ?oc=5
+- **客观摘要**：A股成交额，再创年内新低！“率先回踩”的创业板，今天率先止跌了 www.mrjjxw.com
 
-## 8. [社会热点] 万载县委统战部举办AI专题培训
-- **评分**：8.8/10 | **首发时间**：2026-12-28 13:51 | **来源**：中新网即时
-- **原文核验**：https://www.chinanews.com.cn/txy/2026/12-28/10755937.shtml
-- **客观摘要**：为提升全县统战系统干部人才学用AI的思维和能力，推动AI技术为统战工作赋能增效，12月25日，万载县委统战部举办全县统战系统AI专题培训。各乡镇(街道)统战委员，县委统战部机关干部，县新联会及网联分会会员等50余人参加。
+## 8. [社会热点] 官方通报成都灯会打铁花演员全身着火跳湖：演练测试阶段，演员未受伤
+- **评分**：9.2/10 | **首发时间**：2026-12-27 19:50 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pcS1IaFV3Q3dUcWw5VTd1SmIxUl9LenB5SFBYX3VxTWtxOVZvT2M5NmNXbU12MUpEVlJJRXVGRExKX2xuOEJWLTZ5ZnkyMFAxZU1uOFlSWklTc0ZPa1Vueg?oc=5
+- **客观摘要**：官方通报成都灯会打铁花演员全身着火跳湖：演练测试阶段，演员未受伤 ThePaper.cn
 
-## 9. [社会热点] 快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信
-- **评分**：8.8/10 | **首发时间**：2026-12-28 14:14 | **来源**：中新网即时
-- **原文核验**：https://www.chinanews.com.cn/sh/2026/12-28/10755952.shtml
-- **客观摘要**：给爱车充电是新能源车主的日常操作。国家能源局数据显示，截至今年11月底，我国电动汽车充电基础设施(枪)总数超过2600万个；截至今年6月底，全国新能源汽车保有量达4897万辆。
+## 9. [社会热点] 官方通报“员工脚踩传送带上已洗净的胡萝卜”：涉事批次胡萝卜已全部封存，作无害化处理，未流入市场，企业已对涉事人员作出处理
+- **评分**：9.4/10 | **首发时间**：2026-12-27 21:15 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xdWpLc3ptZnFxeUN1UUw2aC1YWjJnd0VjSW1pMHJURV8tLUs5bTc1akpRRWFXclBoaUp5MWtoVkVFWUZTUThtb1RvMG56bWNLZTN2OUlXanVBcVQ2Zng2bA?oc=5
+- **客观摘要**：官方通报“员工脚踩传送带上已洗净的胡萝卜”：涉事批次胡萝卜已全部封存，作无害化处理，未流入市场，企业已对涉事人员作出处理 ThePaper.cn
 
-## 10. [社会热点] 衡港高铁开通 助力京津冀互联互通
-- **评分**：8.8/10 | **首发时间**：2026-12-28 14:37 | **来源**：中新网即时
-- **原文核验**：https://www.chinanews.com.cn/tp/2026/12-28/10755962.shtml
-- **客观摘要**：图为列车停靠站台。中新社记者 翟羽佳 摄 该列车折返开往黄骅港时车次变更为K6609次。图为旅客自拍留念。中新社记者 翟羽佳 摄 图为乘坐该趟列车的旅客有序出站。中新社记者 翟羽佳 摄 图为庆祝开通仪式现场。中新社记者 翟羽佳 摄 该列车折返开往黄骅港时车次变更为K6609次。图为旅客登车。中新社记者 翟羽佳 摄
+## 10. [社会热点] “上面有人检查，让我把门关了，刚才通知的”，央视曝光：突击检查前总有人通风报信
+- **评分**：9.2/10 | **首发时间**：2026-12-27 21:25 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xRXZsdVVhVE91T0lEU2Vfd0xUSXpzQmI5bUtPd05rWkQxTExjT2NEUHpKWGxfNF8xUlZMSUducW9VdG91RG52SUhuUFI0cnhxckRWLWZKSUZEelZNRlg4dw?oc=5
+- **客观摘要**：“上面有人检查，让我把门关了，刚才通知的”，央视曝光：突击检查前总有人通风报信 ThePaper.cn
 
-## 11. [冷门信息差] 魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日
-- **评分**：8.5/10 | **首发时间**：2026-12-28 10:08 | **来源**：IT之家科技
-- **原文核验**：https://www.ithome.com/1/048/318.htm
-- **客观摘要**：IT之家 12 月 28 日消息，魅族科技今日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30 全网直播。 对未来的想象，从未停止 AI 的更多可能，等待我们一起探索 AI 明日设备，追求源于热爱 从官方预热海报来看，预计将推出魅族 AI 小方块新品。 魅族有一款新机于今年
+## 11. [社会热点] 周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年
+- **评分**：9.2/10 | **首发时间**：2026-12-27 22:38 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STlROWDJGc21YRUVrZlM0YzBMMEs3OWNJWWxncEt6RGFaM2pCNGk2eXpKSWdZSElON0tPb0pOVVBYa1lJZEdoU0xJOHcwV3FweWJnbXFJTlJCanlRRUJMWA?oc=5
+- **客观摘要**：周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年 ThePaper.cn
 
-## 12. [冷门信息差] “AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故
-- **评分**：8.5/10 | **首发时间**：2026-12-28 10:16 | **来源**：IT之家科技
-- **原文核验**：https://www.ithome.com/1/048/321.htm
-- **客观摘要**：IT之家 12 月 28 日消息，诺贝尔奖得主杰弗里 · 辛顿周日在美国广播公司的《本周》节目中表示，随着 AI 模型越来越智能、高效，人类可能面临一场大规模危机。 IT之家了解到，辛顿表示：“许多人都认为，2027 年可能是 AI 试图夺取控制权的一年，其中就包括 OpenAI 董事会成员保罗 · 克里斯蒂亚诺，他对
+## 12. [冷门信息差] 证监会，最新发声，央行、财政部，重磅部署
+- **评分**：9.1/10 | **首发时间**：2026-12-27 17:38 | **来源**：部委重磅数据与政策
+- **原文核验**：https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ubGU5anlQbXNuM1VWMUhKQjNUaVpNTTBZWHY1RVFRcWRtSzBCTjZ4S0hxbUJmQ3Bib1pZVk1xYktvUDBPalJ0Ty1Jc0JZOFZS?oc=5
+- **客观摘要**：证监会，最新发声，央行、财政部，重磅部署 凤凰网
 
-## 13. [冷门信息差] 前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？
-- **评分**：8.5/10 | **首发时间**：2026-12-28 10:38 | **来源**：IT之家科技
-- **原文核验**：https://www.ithome.com/1/048/330.htm
-- **客观摘要**：IT之家 12 月 28 日消息，微软近期发文称，公司团队利用 AI 智能体，通过 WebView2 和 WebGL 重构 Windows 11 系统照片应用（Microsoft Photos）的部分功能，应用大部分前端代码现已由 AI 智能体编写。 曾参与 Windows 7 开发的前微软项目经理丹尼尔 · 科尔涅夫
+## 13. [冷门信息差] 新媒披露AI视频炒作危机，盗脸+AI改嘴型或成虚假信息新“模板”
+- **评分**：9.1/10 | **首发时间**：2026-12-27 19:08 | **来源**：硬科技与产业拐点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5td00zRk1Fc0NsQ0pmOHJ6bUlYUWRfTXlBOU8zRE85WkJadmwyRS1nZlRsOVEwSGpYbUpZNVRBR0g4SlRRemdpTEhTV3NQLXRGUUVSS285OHdBcmdUT290YQ?oc=5
+- **客观摘要**：新媒披露AI视频炒作危机，盗脸+AI改嘴型或成虚假信息新“模板” ThePaper.cn
 
-## 14. [金融投资] 元旦将至 消费市场持续升温
-- **评分**：8.5/10 | **首发时间**：2026-12-28 11:12 | **来源**：中新网财经
-- **原文核验**：https://www.chinanews.com.cn/cj/2026/12-28/10755825.shtml
-- **客观摘要**：央视网消息(新闻联播)：元旦将至，各地不断丰富产品供给，节前消费市场持续升温。
+## 14. [冷门信息差] 为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？
+- **评分**：9.1/10 | **首发时间**：2026-12-27 19:30 | **来源**：硬科技与产业拐点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KQ2xpRzZ2Q3VPOEQtaTlId1oyeUU5eE9wTGdPeGZaYnVpM0NhQUJ2Z1hOT3VhZ0hlaUVqUHp4eklnRkdHTzI0N25tY01tQ3hublNsS2xoMnpldHRSdkExSw?oc=5
+- **客观摘要**：为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？ ThePaper.cn
 
-## 15. [民生切身] 果洛久治：检护民生敞开门 司法为民暖高原
-- **评分**：7.7/10 | **首发时间**：2026-12-27 17:51 | **来源**：新华社民生(GoogleNews)
-- **原文核验**：https://news.google.com/rss/articles/CBMiggFBVV95cUxORkZqT1BDSEVETE5ySDBSR00zUWE2WmRWVGUwUXptX1NDeUVYejdxYUF0X1pSaXJxTllQNVBEMGZ1X0ZRbTVZSHYzeDhQV2lyOXBDVEhzUWJia0JxWmtyTURDc0t6Z3F1N2UyYzVhazdab2ZSVXZOSDdqc3hKQVRVVS13?oc=5
-- **客观摘要**：果洛久治：检护民生敞开门 司法为民暖高原 新华网
+## 15. [民生切身] 哪些职业资格证书可享个税专项附加扣除
+- **评分**：9.1/10 | **首发时间**：2026-12-28 06:38 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OcnhCbkpGTE5YN3hCUHRDbXYyajVIWkhUM3BVZElWUFN5UzVPZHFFbFdZNDd1ak9udjktdmxIYXJ0TlRLVG5yX2VqUDBaMkpSVjZ2UkF1ZlhabHBBOXJMMmVvOWJXS2xi?oc=5
+- **客观摘要**：哪些职业资格证书可享个税专项附加扣除 中国新闻网
 
-## 16. [民生切身] 第一观察｜总书记的2026，一瞬一帧的印记
-- **评分**：7.7/10 | **首发时间**：2026-12-28 00:06 | **来源**：新华社民生(GoogleNews)
-- **原文核验**：https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZSjNPUTRDSmlST3lQOVIxZ3VBLTFNV1lRSHlrZHNxMl9mRUd5cHNIZ3NoOUpqTkZjNzF6WWdwa1pNOGk4dUI2VjRpUXNjYlJCY0ZPdnM2MFhEN1B0eHJ0Q2J5QWMtVEJ6SS14UTRTY3pHc0c4WjFpUzYzVUgzdw?oc=5
-- **客观摘要**：第一观察｜总书记的2026，一瞬一帧的印记 新华网
+## 16. [民生切身] 事关医保、税费、汽车 这些新规1月1日起实施
+- **评分**：9.1/10 | **首发时间**：2026-12-28 07:44 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiaEFVX3lxTE51NkJTbG1vVGlaZC04Y3NTMzRlZ01mWGRxQUhZUFN4SEVHS1lKb1pTSHNOVjNMTUs2UFRQanNRYzk3cVg4VXVjNlBMSjUybEtFVmpJRDJLZndlcUtPRnRmeG84Z01RMWZX?oc=5
+- **客观摘要**：事关医保、税费、汽车 这些新规1月1日起实施 中国新闻网
