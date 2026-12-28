@@ -1,7 +1,7 @@
 {
   "hours": 24,
   "topic_dedup": true,
-  "dedup_jaccard_threshold": 0.45,
+  "dedup_jaccard_threshold": 0.36,
   "min_score": 6.5,
   "timeout_seconds": 12,
   "digest": {
