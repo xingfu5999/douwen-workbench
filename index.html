@@ -3035,7 +3035,9 @@
             ctx.fillStyle = '#ffffff';
             ctx.fillText(capTxt, padLeft + 25, imgTop + imgH - 21);
 
-            y = imgTop + imgH + 46;
+            y = imgTop + imgH + 58;
+          } else {
+            y += 46;
           }
 
           const titleSize = 46;
@@ -3077,9 +3079,13 @@
 
           ctx.font = `700 22px ${sansFamily}`;
           ctx.fillStyle = th.title;
-          const srcMetaTxt = `来源：${srcStr}`;
+          let srcMetaTxt = `来源：${srcStr}`;
+          const maxSrcX = padLeft + 16 + ctx.measureText(dateMetaTxt).width + 24; 
+          const maxSrcW = Math.max(120, padLeft + contentW - 16 - maxSrcX);
+          while (srcMetaTxt.length > 4 && ctx.measureText(srcMetaTxt).width > maxSrcW) {
+            srcMetaTxt = srcMetaTxt.slice(0, -2) + '…';
+          }
           const smw = ctx.measureText(srcMetaTxt).width;
-          const maxSrcX = padLeft + 16 + ctx.measureText(dateMetaTxt).width + 24;
           const drawSrcX = Math.max(maxSrcX, padLeft + contentW - 16 - smw);
           ctx.fillText(srcMetaTxt, drawSrcX, metaTop + 30);
 
