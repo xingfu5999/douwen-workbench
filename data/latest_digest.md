@@ -27,12 +27,12 @@
 - **原文核验**：https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nNEtkQl96bjZlNE15UEpnZnZmdFhhZjdKQTBnQS1sOVY2d0YzT2FqOUJCR0ZfOFJPZFFsZXZkcTRvd0txZTZJcXNaR0pPNXMtZks5RjlFTmQxTHhCU1lTMlp3?oc=5
 - **客观摘要**：光大证券策略首席分析师张宇生：2027年市场的两条路径，关键差异在AI收入兑现与否 手机网易网
 
-## 6. [金融投资] 每经专访瑞银财富管理投资总监办公室李萌博士：美债收益率或已处峰值，2027年AI资本开支若放缓将间接利好黄金 - https://www.mrjjxw.com/
+## 6. [金融投资] 每经专访瑞银财富管理投资总监办公室李萌博士：美债收益率或已处峰值，2027年AI资本开支若放缓将间接利好黄金
 - **评分**：9.4/10 | **首发时间**：2026-12-28 00:17 | **来源**：财联社/一财重磅
 - **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FUHhSQnVOaTd1N1dBQWZ1SXFlQVRPYnZoLUFkX3Y5ZnE3Tm9FZ2ZCaGFOQkxfMC0xd0dRMjdpbE4zRk83bHRTU3BqeUVzQ2dCRm5DemlNaFd4U3VPWTExYk9WZ3RGQQ?oc=5
 - **客观摘要**：每经专访瑞银财富管理投资总监办公室李萌博士：美债收益率或已处峰值，2027年AI资本开支若放缓将间接利好黄金 https://www.mrjjxw.com/
 
-## 7. [民生切身] 京沪高铁把时间标成价格：一等座一分钟三块，商务座十块五|全国铁路|中国|京沪高铁_新浪新闻
+## 7. [民生切身] 京沪高铁把时间标成价格：一等座一分钟三块，商务座十块五|全国铁路|中国
 - **评分**：9.4/10 | **首发时间**：2026-12-28 11:22 | **来源**：央媒民生新规
 - **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtSndhVllwLUZDSjdvbzlENi1sVFU5Q0ZDS2hZOXBxcUNRTjZEX2pJejIwWnNVMVRpLV9IQ2pfQ1hSMkhFbkFOWndxN0RDZlV5WllIX1poUE1RU0lGMWdfOWQ3Yw?oc=5
 - **客观摘要**：京沪高铁把时间标成价格：一等座一分钟三块，商务座十块五|全国铁路|中国|京沪高铁_新浪新闻 新浪网
@@ -67,10 +67,10 @@
 - **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xRXZsdVVhVE91T0lEU2Vfd0xUSXpzQmI5bUtPd05rWkQxTExjT2NEUHpKWGxfNF8xUlZMSUducW9VdG91RG52SUhuUFI0cnhxckRWLWZKSUZEelZNRlg4dw?oc=5
 - **客观摘要**：“上面有人检查，让我把门关了，刚才通知的”，央视曝光：突击检查前总有人通风报信 ThePaper.cn
 
-## 14. [社会热点] 周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年
-- **评分**：9.2/10 | **首发时间**：2026-12-27 22:38 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STlROWDJGc21YRUVrZlM0YzBMMEs3OWNJWWxncEt6RGFaM2pCNGk2eXpKSWdZSElON0tPb0pOVVBYa1lJZEdoU0xJOHcwV3FweWJnbXFJTlJCanlRRUJMWA?oc=5
-- **客观摘要**：周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年 ThePaper.cn
+## 14. [社会热点] “打铁花演员表演时着火跳湖”，当地通报：演员对蓑衣进行湿化处理，并在服装内部增设隔热防护层，现场未发生受伤情况
+- **评分**：9.2/10 | **首发时间**：2026-12-27 22:16 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yMUQzaG5kZ2VuMjktT1RCLXF4ZmFxMTU5QjRib1ZXTldmQzVBWHJMNDBnaHNlUjRZLXhwT2M1TThqTFVSV3JjRTVMQXRRTzJRR21yYW91SDZmWTkxN1k5Zw?oc=5
+- **客观摘要**：“打铁花演员表演时着火跳湖”，当地通报：演员对蓑衣进行湿化处理，并在服装内部增设隔热防护层，现场未发生受伤情况 ThePaper.cn
 
 ## 15. [冷门信息差] 证监会，最新发声，央行、财政部，重磅部署
 - **评分**：9.1/10 | **首发时间**：2026-12-27 17:38 | **来源**：部委重磅数据与政策
