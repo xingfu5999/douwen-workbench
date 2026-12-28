@@ -16,11 +16,12 @@ import json
 import os
 import re
 import urllib.request
+import urllib.parse
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
-ROUNDUP_RE = re.compile(r'晚报|综述|新闻早报|盘前必读|日报速递|早间播报|龙虎榜|主力资金|涨停复盘|盘点|直播|早知道|早报')
-HIGH_VALUE_RE = re.compile(r'医保|社保|养老|地铁|高铁|补贴|以旧换新|降息|降准|LPR|央行|证监会|发改委|统计局|国常会|消费|个税|房贷|新能源|AI|芯片')
+ROUNDUP_RE = re.compile(r'晚报|综述|新闻早报|盘前必读|日报速递|早间播报|龙虎榜|主力资金|涨停复盘|盘点|直播|早知道|早报|早新闻|午评|收评|开盘|停牌提示|编辑部|县|乡|镇|村|区：|暖高原|幸福账单|司法为民|拓展发展空间|持续升温|增开多趟|第一观察|学习贯彻|主题教育|调研座谈|召开会议|表彰|慰问|志愿服务|文艺汇演|书画展|数说.*这十年')
+HIGH_VALUE_RE = re.compile(r'1月1日起|新规|正式实施|涨价|降价|免费|补贴|医保|社保|退休|延迟|个税|房贷|降息|降准|央行|证监会|A股|黄金|暴涨|暴跌|新高|新低|首次|突破|史上|万亿|曝光|通报|处罚|召回|辟谣|高铁|一站直达|车船税|国标|AI|芯片|关税')
 DRAFT_LAW_RE = re.compile(r'(草案|征求意见稿|一审|二审|三审|提请审议)')
 REPO_OP_RE = re.compile(r'(逆回购|MLF|中期借贷便利)')
 MEDIA_SUFFIX_RE = re.compile(r'\s*[-—–|｜]\s*[^-—–|｜]{2,18}$')
@@ -94,7 +95,10 @@ def apply_compliance_guards(title: str, desc: str, src_name: str, date_str: str,
 
 def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
     items = []
-    req = urllib.request.Request(src['url'], headers={'User-Agent': UA})
+    target_url = src.get('url') or (
+        'https://news.google.com/rss/search?q=' + urllib.parse.quote(src['query']) + '&hl=zh-CN&gl=CN&ceid=CN:zh-Hans'
+    )
+    req = urllib.request.Request(target_url, headers={'User-Agent': UA})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             xml_bytes = resp.read()
@@ -113,6 +117,9 @@ def fetch_rss(src: dict, cutoff_ts: float, timeout: int):
             or ''
         )
         title = MEDIA_SUFFIX_RE.sub('', raw_title).strip() or raw_title
+        title = re.sub(r'(#快讯|__[^_]+$|（编辑[:：][^）]+）|\(编辑[:：][^)]+\))', '', title).strip()
+        if ROUNDUP_RE.search(title):
+            continue
         link = (node.findtext('link') or '').strip()
         if not link:
             link_el = node.find('{http://www.w3.org/2005/Atom}link')
