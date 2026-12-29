@@ -1,83 +1,83 @@
-# 抖闻工坊 · Horizon 每日实时核验简报 (2026-12-28)
+# 抖闻工坊 · Horizon 每日实时核验简报 (2026-12-29)
 
 > 抓取窗口：最近 24 小时 | 精选条数：16 条（已强化同题去重与合规防误导标注）
 
-## 1. [金融投资] A股早盘走势分化，创业板50指数上涨0.73%，1只相关ETF半日成交超9亿元
-- **评分**：9.6/10 | **首发时间**：2026-12-28 13:47 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE50NkRGb2lfYTczbmJheFBEcjdDcFk1anN6dVE5MkNNeHk1TkFvM2hCdnZwY2tlVWRFVFk5blIzc2Q2M0hKVU41VWgzUHU0ajc3V1NOLVhqdHNxSGcyd2tiLWJjb1RaZw?oc=5
-- **客观摘要**：A股早盘走势分化，创业板50指数上涨0.73%，1只相关ETF半日成交超9亿元 东方财富
+## 1. [金融投资] 全球主动新兴市场基金加仓中国：近98%已持有中国资产，超配A股和港股比例创12年新高
+- **评分**：9.6/10 | **首发时间**：2026-12-28 18:34 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IUWZzeFNGWEZJNG5VY3IwZGcxWllCNkU0WTdMRFpKRFl2a2tXTmxLWFZPa3pzYmpOWXp5Nkt5eC1EUzk2VjM5UjN2RUFYbmw5Wko4dVpQM01QQ3JTMWt0bVlLWTExQQ?oc=5
+- **客观摘要**：全球主动新兴市场基金加仓中国：近98%已持有中国资产，超配A股和港股比例创12年新高 https://www.mrjjxw.com/
 
-## 2. [金融投资] 光大证券策略首席分析师张宇生：2027年市场的两条路径，关键差异在AI收入兑现与否
-- **评分**：9.4/10 | **首发时间**：2026-12-27 22:15 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nNEtkQl96bjZlNE15UEpnZnZmdFhhZjdKQTBnQS1sOVY2d0YzT2FqOUJCR0ZfOFJPZFFsZXZkcTRvd0txZTZJcXNaR0pPNXMtZks5RjlFTmQxTHhCU1lTMlp3?oc=5
-- **客观摘要**：光大证券策略首席分析师张宇生：2027年市场的两条路径，关键差异在AI收入兑现与否 手机网易网
+## 2. [金融投资] 港股速报 | 港股早盘高开！这家公司财务恶化，股价却暴涨超200%
+- **评分**：9.6/10 | **首发时间**：2026-12-29 10:48 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIaXRfY2lMaHJ2TEZCcXBhZ0h1eEoxOWY5ZDVEZjhzSzZrTG9QUHdCYnFZdDZkMFNsaHVEcFdEZ3hpME9RSUhWQ1ZmNEUxY1p1cjZ2WWlsTHlOdEt0dFpDbVVoWFA5UQ?oc=5
+- **客观摘要**：港股速报 | 港股早盘高开！这家公司财务恶化，股价却暴涨超200% https://www.mrjjxw.com/
 
-## 3. [金融投资] 每经专访瑞银财富管理投资总监办公室李萌博士：美债收益率或已处峰值，2027年AI资本开支若放缓将间接利好黄金
-- **评分**：9.4/10 | **首发时间**：2026-12-28 00:17 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FUHhSQnVOaTd1N1dBQWZ1SXFlQVRPYnZoLUFkX3Y5ZnE3Tm9FZ2ZCaGFOQkxfMC0xd0dRMjdpbE4zRk83bHRTU3BqeUVzQ2dCRm5DemlNaFd4U3VPWTExYk9WZ3RGQQ?oc=5
-- **客观摘要**：每经专访瑞银财富管理投资总监办公室李萌博士：美债收益率或已处峰值，2027年AI资本开支若放缓将间接利好黄金 https://www.mrjjxw.com/
+## 3. [民生切身] 人民日报评上海出租汽车新规：须直面相关各方诉求，根据社会反馈，有针对性地调整前进步幅
+- **评分**：9.4/10 | **首发时间**：2026-12-28 13:47 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMickFVX3lxTE81QzlVRC12ZFFkVDMtb3QzQWJiaG5jU1ZiOFZscGxkNFN6b181Q3RMNHJaSjY3SUlEV3FWN085bFM1TWo5YTJWcDQtbDdDN0Z0aUxHWGgxbFU2QkFmMXNJNjlqLVdyVEJ2YVRjajhGdkVuUQ?oc=5
+- **客观摘要**：人民日报评上海出租汽车新规：须直面相关各方诉求，根据社会反馈，有针对性地调整前进步幅 新浪网
 
-## 4. [民生切身] 京沪高铁把时间标成价格：一等座一分钟三块，商务座十块五|全国铁路|中国
-- **评分**：9.4/10 | **首发时间**：2026-12-28 11:22 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtSndhVllwLUZDSjdvbzlENi1sVFU5Q0ZDS2hZOXBxcUNRTjZEX2pJejIwWnNVMVRpLV9IQ2pfQ1hSMkhFbkFOWndxN0RDZlV5WllIX1poUE1RU0lGMWdfOWQ3Yw?oc=5
-- **客观摘要**：京沪高铁把时间标成价格：一等座一分钟三块，商务座十块五|全国铁路|中国|京沪高铁_新浪新闻 新浪网
+## 4. [金融投资] A股风格切换、成长风格大幅回调，价值ETF易方达（159263）标的指数上周逆势收涨
+- **评分**：9.4/10 | **首发时间**：2026-12-28 14:04 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkE3UTd0WXAwMzFCYXJhdE5mM1lGbTE3Sm1YT2pHQWFhWHdvbV8tVG9kb0F4UFkwQUY0ZW1iYlh3SGRxN1M4dHdYWlQyU0Y1NTRBQmpyNkdYdFpEQVN4N25GaldjUDUwMVJpWVF5d1Z1a1JmUzd1dk5LUi10VjZMMkh1V1ZpWk1h?oc=5
+- **客观摘要**：A股风格切换、成长风格大幅回调，价值ETF易方达（159263）标的指数上周逆势收涨 搜狐网
 
-## 5. [民生切身] 上海打车新规一周：近7000人考“人证”，有司机日赚1300元，人民日报：必须直面各方诉求
-- **评分**：9.4/10 | **首发时间**：2026-12-28 11:48 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXMENCUEpxRWxVd2YwSUxhYmhIbmFETHp2M3p5Z1ltWWNWYlZoRjRxZ0RtVGFJY0dnU0tIcXBWNFZzb2tQdTE1Unk4N1JEMUJLZVR6OU1MNE5lRV9Pek1qektIYWZuZw?oc=5
-- **客观摘要**：上海打车新规一周：近7000人考“人证”，有司机日赚1300元，人民日报：必须直面各方诉求 东方财富
-
-## 6. [金融投资] 缩量919 亿！超 3300 股下跌，资金为何从黄金流向核聚变？|科创50 指数|创业板指|深成指|沪指|秦川机床
+## 5. [金融投资] 缩量919 亿！超 3300 股下跌，资金为何从黄金流向核聚变？|科创50 指数|创业板指|深成指|沪指|秦川机床
 - **评分**：9.4/10 | **首发时间**：2026-12-28 15:02 | **来源**：财联社/一财重磅
 - **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zNEdGb1NmMlNTWDBaX25ISHR5RUU0ZklwSnl1TFNBZlp5TF9XTDA2M2pSUnJiVFkxUEtyX2pta0U5XzJnYjhEeXBWOUtTaW9wUm5Qc1lFVWotc1FPUVQ1WVVqVQ?oc=5
 - **客观摘要**：缩量919 亿！超 3300 股下跌，资金为何从黄金流向核聚变？|科创50 指数|创业板指|深成指|沪指|秦川机床|天融信_新浪新闻 新浪网
 
-## 7. [民生切身] 明天起，“短途蹭饭商务座”将成历史，新规实施前不少网友上车体验：33元车票能免费吃49元盒饭，工作人员还赠送眼罩、耳机等旅行用品
-- **评分**：9.2/10 | **首发时间**：2026-12-27 17:32 | **来源**：全国民生与消费
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UjViN0o1dXZGQWRNS2JNcnFkSFplcF85aWtMYTVWNjlyTDd4aW81Wjg4NTVkX3JIb19lWW95QmlRVTM0TkdrT1BFNml6VzN4QjdqVi1HTnc1eHp5QnhzeA?oc=5
-- **客观摘要**：明天起，“短途蹭饭商务座”将成历史，新规实施前不少网友上车体验：33元车票能免费吃49元盒饭，工作人员还赠送眼罩、耳机等旅行用品 ThePaper.cn
+## 6. [冷门信息差] 12月28日，人社部、财政部公布关于2026年度调整退休人员基本养老金的通知了吗？
+- **评分**：9.6/10 | **首发时间**：2026-12-28 15:13 | **来源**：部委重磅数据与政策
+- **原文核验**：https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wYi1aZk12N1hySFRHVi15R3owbzg4dW5uZjdGQTdPcTVMU1N2QzdRT05vTC1xUjVpcGozaHExeDJnU2hjSm96YXBqalVBTEZiSmhR?oc=5
+- **客观摘要**：12月28日，人社部、财政部公布关于2026年度调整退休人员基本养老金的通知了吗？ 网易新闻客户端
 
-## 8. [社会热点] 官方通报成都灯会打铁花演员全身着火跳湖：演练测试阶段，演员未受伤
-- **评分**：9.2/10 | **首发时间**：2026-12-27 19:50 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pcS1IaFV3Q3dUcWw5VTd1SmIxUl9LenB5SFBYX3VxTWtxOVZvT2M5NmNXbU12MUpEVlJJRXVGRExKX2xuOEJWLTZ5ZnkyMFAxZU1uOFlSWklTc0ZPa1Vueg?oc=5
-- **客观摘要**：官方通报成都灯会打铁花演员全身着火跳湖：演练测试阶段，演员未受伤 ThePaper.cn
+## 7. [民生切身] 以后坐高铁看车头字母就知道速度，T 特 K 快 12 月 28 日开跑|全国铁路|动车组列车|列车运行图
+- **评分**：9.4/10 | **首发时间**：2026-12-28 16:08 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIdHI3M2M4NUlRZHVreEJORUlDYVVEMFV1RTlWN1pCQ1M4ODFmZnJnZ00tVDY4RWlLVEJoWVpaeUFDVFlUWmhuQWtkaWxxdmRYTzd2eWFONlhXaUtnRjN1TnZKYw?oc=5
+- **客观摘要**：以后坐高铁看车头字母就知道速度，T 特 K 快 12 月 28 日开跑|全国铁路|动车组列车|列车运行图|T 特 K 快高铁_新浪新闻 新浪网
 
-## 9. [社会热点] “上面有人检查，让我把门关了，刚才通知的”，央视曝光：突击检查前总有人通风报信
-- **评分**：9.2/10 | **首发时间**：2026-12-27 21:25 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xRXZsdVVhVE91T0lEU2Vfd0xUSXpzQmI5bUtPd05rWkQxTExjT2NEUHpKWGxfNF8xUlZMSUducW9VdG91RG52SUhuUFI0cnhxckRWLWZKSUZEelZNRlg4dw?oc=5
-- **客观摘要**：“上面有人检查，让我把门关了，刚才通知的”，央视曝光：突击检查前总有人通风报信 ThePaper.cn
+## 8. [民生切身] 国际油价拉升，布油逼近89美元，黄金击穿3600美元，比特币跌破4.8万美元，加密货币近9万人爆仓
+- **评分**：9.4/10 | **首发时间**：2026-12-28 16:26 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMijwFBVV95cUxPVkgwNFB3Y28xUEQ1OTY5ZURXUURobUdqQjEyQ2haaTR1ZDU2MGVvVlp3ZDU0Q3E3ck9LYk9lUk93WHFqcEpHZG1IcUl2Y1pjOGdpV3dHSVQ4WmhlT1hGVVdvWjlMcFFtXzNFWWpnOFVlcHhnRHA5bS1iQ0J3RDhqTTczQ05BclcwaWNaOVp2QQ?oc=5
+- **客观摘要**：国际油价拉升，布油逼近89美元，黄金击穿3600美元，比特币跌破4.8万美元，加密货币近9万人爆仓 21财经
 
-## 10. [民生切身] 网传金晨、王楚然团队“互撕”，圈内导演晒双方经纪人朋友圈辟谣：我怎么没看到呢？
-- **评分**：9.2/10 | **首发时间**：2026-12-27 21:32 | **来源**：全国民生与消费
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE02anR5Vm1BRkhFQkJMclIwcjBpR3B5SmtNWGRJc2RJeFE5VURrMWJJRENZX2tKXzVVNzZYdlVBQm1lTlhkazV2NThLdTFnNzItX3hpck9oSEVadXhIdFoyMA?oc=5
-- **客观摘要**：网传金晨、王楚然团队“互撕”，圈内导演晒双方经纪人朋友圈辟谣：我怎么没看到呢？ ThePaper.cn
+## 9. [冷门信息差] 【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》
+- **评分**：9.6/10 | **首发时间**：2026-12-29 09:30 | **来源**：部委重磅数据与政策
+- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3RU9UWDNhSjkta3RHNUtNcUwwUXc2QUxTVFJvX2ZiX04yWEM2Y1dZY3BHNXFBa21pN1haYXlld2NQSnlNV2pXX3hjMGY5XzIxeFN4RUdSNlp4VVNvZk1OMndXVQ?oc=5
+- **客观摘要**：【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》 潮起网
 
-## 11. [社会热点] 员工车间脚踩胡萝卜模仿“走秀”，官方通报：企业已对涉事人员作出处理，涉事批次胡萝卜已全部封存，未流入市场
-- **评分**：9.2/10 | **首发时间**：2026-12-27 22:17 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVFWMFRVWmk5dVlKc1VDZ0NjQlN0OEJ5a0hCajhpN0xuVmlNSC1qWm82anpDVnNTdWhhN0ItazcwQkJLOUZkU0Fha1l6YzV2TEJXR1VTOWJvbnI3dWJTSA?oc=5
-- **客观摘要**：员工车间脚踩胡萝卜模仿“走秀”，官方通报：企业已对涉事人员作出处理，涉事批次胡萝卜已全部封存，未流入市场 ThePaper.cn
+## 10. [民生切身] 2026 年，海外网友从隔着屏幕看中国，变成了坐上高铁|新华社|中国高铁
+- **评分**：9.4/10 | **首发时间**：2026-12-29 11:14 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NdmV3OVpXdEhvRUJHMFUxWElicDhsWnRuN2NkZlQ5d1loMklscTJ0aXhLSGxrdnZBTlV0OHExUEMzeVdobEU1Vmpkb2pmR25zWXJIWnNHVTZoeXlhN1NCZmJxMA?oc=5
+- **客观摘要**：2026 年，海外网友从隔着屏幕看中国，变成了坐上高铁|新华社|中国高铁|ChinaTravel_新浪新闻 新浪网
 
-## 12. [社会热点] 周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年
-- **评分**：9.2/10 | **首发时间**：2026-12-27 22:38 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STlROWDJGc21YRUVrZlM0YzBMMEs3OWNJWWxncEt6RGFaM2pCNGk2eXpKSWdZSElON0tPb0pOVVBYa1lJZEdoU0xJOHcwV3FweWJnbXFJTlJCanlRRUJMWA?oc=5
-- **客观摘要**：周雨发文道歉：发生争执、摔拍、是我做错了；此前中国乒协通报周雨被禁赛1年 ThePaper.cn
+## 11. [社会热点] 独家｜华大系首次在国内打响专利权属官司，起诉贺建奎14年前创立的测序仪企业
+- **评分**：9.4/10 | **首发时间**：2026-12-28 13:03 | **来源**：全网权威热点 / 硬科技与产业拐点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzZ2RZMFJnVndVUWxzUWd5Y1BTUVZsanp2RHM3TWdWMi1TdVdEUUtRTXZBaFRJY1dRQVQxdDlWQTdTNi0zWVh0ajBFMk1iQ0Q5M182cVlLUk5DMzdnTjUxNg?oc=5
+- **客观摘要**：独家｜华大系首次在国内打响专利权属官司，起诉贺建奎14年前创立的测序仪企业 ThePaper.cn
 
-## 13. [民生切身] 全国铁路正式实行 2027 年一季度列车运行图，T（特）K（快）高铁今日开跑
-- **评分**：9.2/10 | **首发时间**：2026-12-28 08:24 | **来源**：全国民生与消费
-- **原文核验**：https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZOHU5bEJiWVhHSG5MUV8wc0lsUjVNN1hXRjJvRkFlY3R6bEdaQlBBVGVLb2ZrTlR3NHBUc255eXFsM3FPUDNxRGdfVVd3ZVlyYmE5czROcFpxN2VMWWJBNm1YUHhpLXJLZVdHaVl3TFdkTktFOFVaWVdsSUtUeDQ?oc=5
-- **客观摘要**：全国铁路正式实行 2027 年一季度列车运行图，T（特）K（快）高铁今日开跑 新浪财经
+## 12. [社会热点] 合肥警方通报：一外卖站2年18起事故致2死多伤，外卖站负责人被采取刑事强制措施
+- **评分**：9.2/10 | **首发时间**：2026-12-28 13:17 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlQzE2eUpuaDVIbXhScnFUTDJoazN1MjZHRVRCR1lzX0Fmc0duUEZnYU9XOG9UVUliU3BuNFk1VnYzVXJnak9xNndxdXVYQzFuWmttSUpRcVdFNGRnMFRHLQ?oc=5
+- **客观摘要**：合肥警方通报：一外卖站2年18起事故致2死多伤，外卖站负责人被采取刑事强制措施 ThePaper.cn
 
-## 14. [冷门信息差] 新媒披露AI视频炒作危机，盗脸+AI改嘴型或成虚假信息新“模板”
-- **评分**：9.1/10 | **首发时间**：2026-12-27 19:08 | **来源**：硬科技与产业拐点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5td00zRk1Fc0NsQ0pmOHJ6bUlYUWRfTXlBOU8zRE85WkJadmwyRS1nZlRsOVEwSGpYbUpZNVRBR0g4SlRRemdpTEhTV3NQLXRGUUVSS285OHdBcmdUT290YQ?oc=5
-- **客观摘要**：新媒披露AI视频炒作危机，盗脸+AI改嘴型或成虚假信息新“模板” ThePaper.cn
+## 13. [民生切身] 2026年成PC行业“难忘年”：涨价潮改变一切，Agent PC一夜起风
+- **评分**：9.2/10 | **首发时间**：2026-12-28 13:39 | **来源**：全国民生与消费
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RR2lSbU5xY2I0UWg2T1ZZa0pfY0dXTUFyb3l1YTVHcmFldWxVLTVsa3l0YkRJSlZ5eGNZc0d4OFVGMWM1Tm9GTjhvOU9qSHVIUGJDYkF2RzlxajREM0xwNw?oc=5
+- **客观摘要**：2026年成PC行业“难忘年”：涨价潮改变一切，Agent PC一夜起风 ThePaper.cn
 
-## 15. [冷门信息差] 为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？
-- **评分**：9.1/10 | **首发时间**：2026-12-27 19:30 | **来源**：硬科技与产业拐点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KQ2xpRzZ2Q3VPOEQtaTlId1oyeUU5eE9wTGdPeGZaYnVpM0NhQUJ2Z1hOT3VhZ0hlaUVqUHp4eklnRkdHTzI0N25tY01tQ3hublNsS2xoMnpldHRSdkExSw?oc=5
-- **客观摘要**：为什么AI短剧的人说话老喜欢噘嘴？还配合攥拳、手指点桌子？ ThePaper.cn
+## 14. [社会热点] 杭州警方通报轿车冲撞行人事故：​​造成多人受伤，其中两名伤势较重，肇事车辆司机高某某（男，25岁）已被公安机关控制，排除酒驾嫌疑
+- **评分**：9.2/10 | **首发时间**：2026-12-28 16:32 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE1id3JTQmQ2SEVRYVRuaTZsX3NmRXZkRzhqQ2RoYlVhR3p1VDE0SGpFb25hUUYxeWZ2eXY4cXlkMXJkZjJRYk9LN0hhS013WVFwakY1Sm51b2o1VEctaXpiVg?oc=5
+- **客观摘要**：杭州警方通报轿车冲撞行人事故：​​造成多人受伤，其中两名伤势较重，肇事车辆司机高某某（男，25岁）已被公安机关控制，排除酒驾嫌疑 ThePaper.cn
 
-## 16. [冷门信息差] Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！
-- **评分**：9.1/10 | **首发时间**：2026-12-27 23:11 | **来源**：硬科技与产业拐点
-- **原文核验**：https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5
-- **客观摘要**：Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！ 财联社
+## 15. [社会热点] “延安路一辆汽车在斑马线撞人”，杭州警方通报：高某某已被控制，多人受伤，2人伤势较重
+- **评分**：9.2/10 | **首发时间**：2026-12-28 17:00 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KWGh2NWVlUkpWbFVfdVNWWl9leGpPMXZTaUliUVhzS3hhLWRjS210WjgwdV9xMW5KTk5EZG5IWjUzYVBkTjM0WlF3ejV0cl91Q3JJTk55ZlFsMVBnLVQxYg?oc=5
+- **客观摘要**：“延安路一辆汽车在斑马线撞人”，杭州警方通报：高某某已被控制，多人受伤，2人伤势较重 ThePaper.cn
+
+## 16. [冷门信息差] 离开电影一年后，我从AI创业者变成投资人｜2026，我选择
+- **评分**：9.1/10 | **首发时间**：2026-12-28 12:46 | **来源**：硬科技与产业拐点
+- **原文核验**：https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KTDU3RGtDems5UDRDeVo5SHRwMVpiYzJRNm1xSGJKcmJ1UE5PUGlPZGNJSm1yQUN5UEFXOVRlMU1FOVJES1Izd3J1SW1pRnA5aHNoak9kZlU?oc=5
+- **客观摘要**：离开电影一年后，我从AI创业者变成投资人｜2026，我选择 Jiemian.com
