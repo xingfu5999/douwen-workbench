@@ -1,83 +1,83 @@
-# 抖闻工坊 · Horizon 每日实时核验简报 (2026-12-31)
+# 抖闻工坊 · Horizon 每日实时核验简报 (2027-01-01)
 
 > 抓取窗口：最近 24 小时 | 精选条数：16 条（已强化同题去重与合规防误导标注）
 
-## 1. [金融投资] 工商银行、农业银行完成向财政部定向增发A股，财政部合计认购2000亿元- 7×24 快讯
-- **评分**：9.8/10 | **首发时间**：2026-12-30 19:18 | **来源**：财联社/一财重磅 / 部委重磅数据与政策
-- **原文核验**：https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Wc1FXZnNtdHZ0ZjNQa1JuOTU1bWo4Q2UwUW5zSDJIMjZXT0N2OGdiVVp2NkhDZzh6bDhIR1E1WHVQRkdHV2tkSA?oc=5
-- **客观摘要**：工商银行、农业银行完成向财政部定向增发A股，财政部合计认购2000亿元- 7×24 快讯 金股讯
+## 1. [金融投资] 证监会回应三起特别代表人诉讼宣判 合计支持超11万名投资者获赔超23亿元
+- **评分**：9.6/10 | **首发时间**：2027-01-01 04:23 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZm1rUHNjeF9WUGFSQ2ZSMEEzVEZwMllGbUgzdDZ0V0FLbk82WGJnMmIzZWtiaWdHSHNhend1UzgyWTFqVUZxWFc3cU42SEF6WDZ6VWo0VmZMMHZOUXJjYzFfeUhVQQ?oc=5
+- **客观摘要**：证监会回应三起特别代表人诉讼宣判 合计支持超11万名投资者获赔超23亿元 东方财富
 
-## 2. [民生切身] 育儿补贴制度实施以来全国已审核发放超6000万人次，各级财政拨付资金超1900亿元- 7×24 快讯
-- **评分**：10.0/10 | **首发时间**：2026-12-30 19:38 | **来源**：央媒民生新规 / 全国民生与消费
-- **原文核验**：https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Sam9aZHMwbmM2SmVmLUp5Q0tYT1lwZjB5em1pZ3pCMHk5empKcWRRN19sQjRsd1d6R0VnaGk1T0xZTlV1UWhyVg?oc=5
-- **客观摘要**：育儿补贴制度实施以来全国已审核发放超6000万人次，各级财政拨付资金超1900亿元- 7×24 快讯 金股讯
+## 2. [民生切身] 外卖补贴“十条”发布：不得要求商家或骑手承担补贴成本 据央视新闻报道，12月30日，市场监管总局官网发布《外卖平台补贴行为规范十条》。规范外卖平台补贴行为，促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展。外卖补贴“十条”正式落地，不得强
+- **评分**：9.4/10 | **首发时间**：2026-12-31 12:08 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3pnV1hiOHFKS0ZfMDZDanpvWHR1aVpfMXNiQTg1QVV1WUZyY1ZrdDVGczUtYmJsWVNqVXJTYlZ0UVYwNUVqcjZJbVRIZ2U2eG9jSmswdWs0Rm4zRTRHcmRGMHBWM1NheU5iRWJ3S29wOE8yN1Y1VmtaTGIyeGRQNy1sZWFEX3FF?oc=5
+- **客观摘要**：外卖补贴“十条”发布：不得要求商家或骑手承担补贴成本 据央视新闻报道，12月30日，市场监管总局官网发布《外卖平台补贴行为规范十条》。规范外卖平台补贴行为，促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展。外卖补贴“十条”正式落地，不得强 搜狐网
 
-## 3. [金融投资] 美股跳水，道指跌近500点，芯片股低迷，英伟达跌超2%，网络安全板块创新高，黄金逼近3500美元
-- **评分**：9.6/10 | **首发时间**：2026-12-31 07:21 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMibkFVX3lxTE9sS0x6QzI2NnNrWlF2NEJPTm5nTlYtT0RNbUUwZTREX3VJM1Z0RFNDYWhDVmktU0JPUWZUYVIwdTBELS1DSVBPZkU4TUVzVHF3aV9MaDl1YU9BT2U3MXRqbFYyVXBhVHVBVFRMamZ3?oc=5
-- **客观摘要**：美股跳水，道指跌近500点，芯片股低迷，英伟达跌超2%，网络安全板块创新高，黄金逼近3500美元 新浪财经
+## 3. [民生切身] 个税确认最后一天！别忘点这一下，明年到手工资可能少几百|个税APP|杰哥讲财税
+- **评分**：9.4/10 | **首发时间**：2026-12-31 13:07 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTE00dl8wcHZaRk9rdlFiV1AxQ3BZeHRfUW5KRXBHZER5a09ZUGVoN3FybUF4b0lhOXpINU53dU9NczZYbE9PR3gxeUdCTUI2QTZPSlR4LXpuZDFISHlGU0JQbFQtOA?oc=5
+- **客观摘要**：个税确认最后一天！别忘点这一下，明年到手工资可能少几百|个税APP|杰哥讲财税|个税专项附加扣除_新浪新闻 新浪网
 
-## 4. [金融投资] 19:07 电报 901亿！长鑫科技创A股个股单日成交额新高
-- **评分**：9.4/10 | **首发时间**：2026-12-30 12:54 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lclhkdDIzLXFjQTE0NGdDbHFLVmhwNzdnQ1M4NXBtR2lPV2p4OEtVRHlDd1pQZUVWRWpmVExvOUE1T3dVRVA1SW0yVHI4amxTYVhVUk9aSlY?oc=5
-- **客观摘要**：19:07 电报 901亿！长鑫科技创A股个股单日成交额新高 chinastarmarket.cn
+## 4. [金融投资] 刘文：美联储或加息到4月 A股有望在春节后有一波小反弹 反转或要等到二季度末
+- **评分**：9.4/10 | **首发时间**：2026-12-31 16:17 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCVVViSlpKeVZzV0pWNGc4WDk0Qk1PSG5WcDRIR2xxaDJxWUZkZ043WnRaSmV1N2F4WkRsSzNhSmNDT0stZU9aZEUtdUF5SXdBLU8yXw?oc=5
+- **客观摘要**：刘文：美联储或加息到4月 A股有望在春节后有一波小反弹 反转或要等到二季度末 第一财经
 
-## 5. [金融投资] 上海黄金交易所：元旦期间维持现有黄金、白银延期品种涨跌停板和保证金比例不变
-- **评分**：9.4/10 | **首发时间**：2026-12-30 12:58 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UUmFuYkJhbXZ4QmNPVTRtbjdzZ01GcHlZZDdVa3hvTEhBSHI2ZURGMUhyeWdjYXY5c2ZLUXRGc21jY0JvTEx6bG5iU2N0QndVY1MtbG9R?oc=5
-- **客观摘要**：上海黄金交易所：元旦期间维持现有黄金、白银延期品种涨跌停板和保证金比例不变 腾讯新闻
+## 5. [社会热点] 今年前11个月上海口岸进出口货值突破13万亿元，占全国比重超26%
+- **评分**：9.4/10 | **首发时间**：2026-12-31 17:18 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMjRHOUtRRTV3NGtnNnJMOTlvVVFlYkRENTEtTS0xSDZUX05XNlMtLXVZT2Z1aGFIaDh0Q1hScFJabU5nUGVPaTQtMXNGN29PTkQwcVB6RTkyVlZNbXRWdg?oc=5
+- **客观摘要**：今年前11个月上海口岸进出口货值突破13万亿元，占全国比重超26% ThePaper.cn
 
-## 6. [民生切身] 中国育儿补贴累计发放超6000万人次 2026年度申请31日截止_天维新闻频道 - Skykiwi.com
-- **评分**：9.4/10 | **首发时间**：2026-12-30 16:18 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMibEFVX3lxTE5iYUliMDUyZFgwUjA2cXZpMDYtekd1TDZRWlB0QWtjVXZqRmZQRnNDMDJzeDBtWFBTU1l0U2pldGdDMXEwZkYwd19lSE9HN2NhejZhRE4ybHJlNDhlUDlMcnZCcVprNS0yOEFWMg?oc=5
-- **客观摘要**：中国育儿补贴累计发放超6000万人次 2026年度申请31日截止_天维新闻频道 - Skykiwi.com SKYKIWI
+## 6. [金融投资] 高盛展望2027年：AI投资持续扩张，1月再加息25基点后见顶，11月迎首次降息
+- **评分**：9.4/10 | **首发时间**：2026-12-31 19:40 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHNvVklYWE90TGdJdGtIU2hDRzE3X3BuMkFCekhPSXYxSUwwejN3NnJsRHEwZ3lCTVFHbFVwN19ZYTUyQ3ZLZmd2ZGxtQ1RFVmxPQ1B0TzNrWXQtOGFXcTF4RVh1bU0zNjBGSk1zSmRCRWtVclRPY2VjZjhOb0VRcThNeWJEanVpNEluTzJfMHUyRHJzeHY0Q1NPeGI4MkFSVGExNllZNA?oc=5
+- **客观摘要**：高盛展望2027年：AI投资持续扩张，1月再加息25基点后见顶，11月迎首次降息 富途牛牛
 
-## 7. [民生切身] [东方时空]整治“内卷式”竞争 为平台补贴行为划红线 《外卖平台补贴行为规范十条》今天发布
-- **评分**：9.8/10 | **首发时间**：2026-12-30 20:39 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMidkFVX3lxTFBoSWRua0hHVElVaUtsblhIQVpJWFZwd3IteHdnaUVMUGNwMEVvVnlPLUZ6OFJfanpGZ2NKSk9FUEZwM3FpdW93d0pkMF9xcW9FaGJJQmplSHRqUXd5WFFSaXZkY1NMWmZGbTFfTnkwY2VtMG8yT1E?oc=5
-- **客观摘要**：[东方时空]整治“内卷式”竞争 为平台补贴行为划红线 《外卖平台补贴行为规范十条》今天发布 CCTV节目官网
+## 7. [民生切身] A股2026年收官：40股股价翻番，九州一轨涨近260%成最牛股
+- **评分**：9.4/10 | **首发时间**：2026-12-31 19:44 | **来源**：全国民生与消费
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DS1VxWGZUNDZ6XzZ1Q0pwX2UtT3RuU25sNllSNEVSc3p2SUNLN3A4S1lCc2R1NXhtS1JsRUdpLWZ1Z05nVHk5bFl3MXU0WktGOHZvLVJacTRidXRzLTNhZQ?oc=5
+- **客观摘要**：A股2026年收官：40股股价翻番，九州一轨涨近260%成最牛股 ThePaper.cn
 
-## 8. [冷门信息差] 美国财政部新规生效：100亿美元内稳定币发行商可选州级监管
-- **评分**：9.4/10 | **首发时间**：2026-12-30 22:56 | **来源**：部委重磅数据与政策
-- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GMDhQamRzUjVYRk9nMDRpR3NOcnpxMjJFTWZvM3BlM2NQUnZreUlvYzZkUzg0aWlJaTUybFNndXQ1WjBha1ZBTm9TUU4yVHA5cWczb1h6ekplMURzNEFldll3WFdRQQ?oc=5
-- **客观摘要**：美国财政部新规生效：100亿美元内稳定币发行商可选州级监管 TradingView
+## 8. [冷门信息差] 国务院关税税则委员会发布公告：调整对原产于加拿大的部分进口商品加征关税措施！商务部调整对加拿大反歧视措施
+- **评分**：9.4/10 | **首发时间**：2026-12-31 19:48 | **来源**：部委重磅数据与政策
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hT2ZEYUN3eUpIdmt3NVFCTWdSc2xJQXZhZXQ4U01DdVF3NVBVR0JXRFlvWkpWc1QwMGRFYW1uSURMOUF6ZDZTMFZfRWJVc3hqS01XYWx2MUNqbzV0dzFDaw?oc=5
+- **客观摘要**：国务院关税税则委员会发布公告：调整对原产于加拿大的部分进口商品加征关税措施！商务部调整对加拿大反歧视措施 东方财富
 
-## 9. [冷门信息差] 产业观察｜工信部发布多项汽车国标分批执行通知：合规成本与竞争格局如何重塑
-- **评分**：9.4/10 | **首发时间**：2026-12-31 01:16 | **来源**：部委重磅数据与政策
-- **原文核验**：https://news.google.com/rss/articles/CBMiXEFVX3lxTE1waVViMnE1QUdQWjlaYm5ialNFaWpZTVVUUENpbks1QXQ5eE1LUjBOM0pGRmFzZXY2OUwwWTVfNTA2SE1FdlNtR2YyZURsN0JoSll6SkVvcEdRM18x?oc=5
-- **客观摘要**：产业观察｜工信部发布多项汽车国标分批执行通知：合规成本与竞争格局如何重塑 网通社汽车
+## 9. [金融投资] 2027投资方向怎么选？首席集体展望：看好黄金、红利公用事业，消费要精挑细选
+- **评分**：9.4/10 | **首发时间**：2026-12-31 21:26 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoc2xJbnpZMDQxeEhTNjkwRHNEY3VBRWJCa0xtc0lQSE1MLTZYVndvajViLS1fbmxobUE2c0t6N0t4QlNLNEw5QkdwaXgtaERFZHA3bGRUZVplVFEz?oc=5
+- **客观摘要**：2027投资方向怎么选？首席集体展望：看好黄金、红利公用事业，消费要精挑细选 证券时报
 
-## 10. [民生切身] 中国出台外卖平台补贴规范十条：不得强制商家参加 不得让骑手承担成本_天维新闻频道 - Skykiwi.com
-- **评分**：9.4/10 | **首发时间**：2026-12-31 02:21 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMibEFVX3lxTE1MMDk3UmMtdzgyT3FYcGdCSGYwdFlMYjczUS1TV1dCMnlVQ3dKc0JMVllndERjRXNFZTdyMkhHZVJtSGZyZUQxWVkwaWExMi1pWXF0V2o1cWliNXFvQlVkaVhwUzc2TjlBeEM1UA?oc=5
-- **客观摘要**：中国出台外卖平台补贴规范十条：不得强制商家参加 不得让骑手承担成本_天维新闻频道 - Skykiwi.com SKYKIWI
+## 10. [冷门信息差] 财政部、国家发改委、工信部、商务部、央行、金融监管总局，联合发布《通知》
+- **评分**：9.4/10 | **首发时间**：2026-12-31 23:42 | **来源**：部委重磅数据与政策
+- **原文核验**：https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENUVnSklnLVVVS3BuYnVGSGNyLWVlU2owalhsY2NJeVF6TnRUUVRjR3RWcV9yTHF6dnl6V1UtT3ltM2JTSERBZ2lJcUxwTC1ReWNHQ2Z0N2h4OVpadWc?oc=5
+- **客观摘要**：财政部、国家发改委、工信部、商务部、央行、金融监管总局，联合发布《通知》 京报网
 
-## 11. [冷门信息差] 国务院关税税则委员会发布公告：调整对原产于加拿大的部分进口商品加征关税措施！商务部调整对加拿大反歧视措施
-- **评分**：9.8/10 | **首发时间**：2026-12-31 11:19 | **来源**：部委重磅数据与政策 / 中新网财经 / 中新网即时
-- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SNi1rUENhMjE1WWYxbXFIOUozd3c3YkxDZG5xc2Z4Yjd5djk4TVg4cHR1dEhDLUxKU3VIY3V3Q2pFWFI0b3NSTVNOdTUtYXBiRlVWdlNQaVhQcExCeFBsNEU0Z2RUQQ?oc=5
-- **客观摘要**：国务院关税税则委员会发布公告：调整对原产于加拿大的部分进口商品加征关税措施！商务部调整对加拿大反歧视措施 https://www.mrjjxw.com/
+## 11. [民生切身] 法国总理：法国正遭遇规模和强度空前的网络攻击 AI让攻击“工业化”_天维新闻频道 - Skykiwi.com
+- **评分**：9.4/10 | **首发时间**：2027-01-01 06:20 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMibEFVX3lxTE5MdGxPZWlQOXRHZnZfTUFhTEZOaE9EdTBKeDBQNWlyZ1RMQXRnZE1NSzR5TWxYUFlhQW9xUnlPVUJFTjNKUThIcXh0aXpnZWdEdllBQTJXSVFRWFpUWlpqSXVSR1ZjNHhMT2wxOA?oc=5
+- **客观摘要**：法国总理：法国正遭遇规模和强度空前的网络攻击 AI让攻击“工业化”_天维新闻频道 - Skykiwi.com SKYKIWI
 
-## 12. [社会热点] 厦门通报吉才神涉嫌非法吸收公众存款案：30人被采取强制措施
-- **评分**：9.4/10 | **首发时间**：2026-12-30 12:03 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xS3dSd2NsbnJqeUNKQzlLa082RGJic3hXdGVCejFOdDA1QXotQk96RUR5cW9oTk01bDFFOTFYN3dsVUotUE1SRWswdjF6OW52dlNpLXFJMUw0RThBVXV3Yg?oc=5
-- **客观摘要**：厦门通报吉才神涉嫌非法吸收公众存款案：30人被采取强制措施 ThePaper.cn
+## 12. [民生切身] 一觉醒来，国际油价飙升，布油涨破90美元，黄金白银齐涨；特朗普被曝尚未决定对伊朗动武；霍尔木兹海峡附近发生四起油轮爆炸事件
+- **评分**：9.4/10 | **首发时间**：2027-01-01 07:44 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fTHA1cjAxZVJjSy16MTdCMjFFeFFXVWZxYTE5WVVVNTdPWExVZWFRMFFGV3N0aXNYWEFOUmFTT1NYcGtWd2lWWUNEVTBFa2tfSDhxckVZcHljZ2M2WDNtTGpR?oc=5
+- **客观摘要**：一觉醒来，国际油价飙升，布油涨破90美元，黄金白银齐涨；特朗普被曝尚未决定对伊朗动武；霍尔木兹海峡附近发生四起油轮爆炸事件 同花顺财经
 
-## 13. [社会热点] 央视曝光：快递网点拦截863份虚假律师函，套取收件人个人信息；经查两人对接境外电诈团伙，每寄1份假律师函获利7块5，警方披露详情
-- **评分**：9.2/10 | **首发时间**：2026-12-30 12:26 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4TzRtRDNFdEh1eGNDVjgxc0dvZEZfQVBObzE2RkU2VUxFUG9saGdaVFV4S1AzMjlkLWpDWTlfUmlIU1k3eldFcGFxUnVtNnh1UGRlbXk2WGNoWFcyZG5HWQ?oc=5
-- **客观摘要**：央视曝光：快递网点拦截863份虚假律师函，套取收件人个人信息；经查两人对接境外电诈团伙，每寄1份假律师函获利7块5，警方披露详情 ThePaper.cn
+## 13. [社会热点] 北京门头沟区通报“明代石牌坊被写标语”：2010年已发现，正进一步研究涂污清除实验性方案
+- **评分**：9.2/10 | **首发时间**：2026-12-31 12:03 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmdVdzelMzRHRVcWVwLXN1UGU5czNxMmNRcldkZnJsSkZWMjhfRjVNdnp0aEI3OHpEVEZGM05HUDFMNmpTWGxpcjJMLUxpNDgtUEZCbDhhblZfWTlMWHZ6dA?oc=5
+- **客观摘要**：北京门头沟区通报“明代石牌坊被写标语”：2010年已发现，正进一步研究涂污清除实验性方案 ThePaper.cn
 
-## 14. [民生切身] 2027年元旦将有一批新规落地！山东将出台全国首部罕见病防治地方性法规
-- **评分**：9.2/10 | **首发时间**：2026-12-30 12:29 | **来源**：全国民生与消费
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wLUlwNGE5Rlp3WGpKMTVyYUg3Y3FtYjJ3aEF5bU9VWFJfdC1kSDd4X1RGRFZHNUthN2VYejR0VUQ0RE9ra1JLYThIRkNQMjB3WjAxZ0FNVHE0XzlwNWtzcQ?oc=5
-- **客观摘要**：2027年元旦将有一批新规落地！山东将出台全国首部罕见病防治地方性法规 ThePaper.cn
+## 14. [社会热点] 全球金融系统遭遇AI攻击潮！网络攻击到底发生了哪些变化？个人如何保障安全？
+- **评分**：9.4/10 | **首发时间**：2026-12-31 12:05 | **来源**：全网权威热点 / 硬科技与产业拐点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BWmVmTFUyNktlLTNDZDUxeHZlRUlwbVFHa256WTJHb0g4dWE4Tm1kNUhJZzRwNkUyUUxQMVVEVzN3amZnU0otdlFSWXR6Wl9TNWdBUUZjM1M2MEdDaXNlSA?oc=5
+- **客观摘要**：全球金融系统遭遇AI攻击潮！网络攻击到底发生了哪些变化？个人如何保障安全？ ThePaper.cn
 
-## 15. [社会热点] 大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查
-- **评分**：9.8/10 | **首发时间**：2026-12-30 17:10 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TMWZPQXRjdmhyMGRmbFlWd3p4ZUVMZFpEaU5ZLXYzdGhhWjNiZ1NDWUVDRHl3NTZ2QjJua2Vza2xNVF9SUEI1R1RjVmJoamphRTZ6OV9weTIyYlpLLTlzNw?oc=5
-- **客观摘要**：大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查 ThePaper.cn
+## 15. [冷门信息差] 特朗普签署公告：2027年起美国对进口精炼铜征收15%关税
+- **评分**：9.4/10 | **首发时间**：2026-12-31 13:18 | **来源**：硬科技与产业拐点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CM0x0ZU9zdmYxRzRHTjg1OTFhdmM1cDVqMTVXdmRwZGhMQUZGdkotZzRTRnBSMlNZbmZVMlB1SnQzZm4zUEk5NFlGamUxdWV3Y29GeFVOeDQ2OHlyUEhUOQ?oc=5
+- **客观摘要**：特朗普签署公告：2027年起美国对进口精炼铜征收15%关税 ThePaper.cn
 
-## 16. [社会热点] 广西灵山通报“‘电蚯蚓机’黑色产业链”：案件正在依法依规处置
-- **评分**：9.4/10 | **首发时间**：2026-12-30 19:45 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE92b2UtMFE4MThoWFhPdEZ0WWZFZXJYRzNGT0NZUEI2YllLT0JpcFRTN0FiemtfVDZBSk8yTjVtLWtfVGVZcmF1TDQ1MVFVeEdTZUdFMGp6c29yWnlsRnNVOA?oc=5
-- **客观摘要**：广西灵山通报“‘电蚯蚓机’黑色产业链”：案件正在依法依规处置 ThePaper.cn
+## 16. [社会热点] 广州理工学院新建楼房工地触电致2死事故评估报告公布，多方被处罚
+- **评分**：9.2/10 | **首发时间**：2026-12-31 14:26 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KSEo1Q0VuSXVoUHVDT01SaEl2RDRuaEpyRndSTVFQM0FHdUlkb2daazlEYXNPY3ptTF81Q0xxLUkxX2Q5S0RJU01fQ01WaEc1ZDRVd0ozN1dUUDI2RTZhVg?oc=5
+- **客观摘要**：广州理工学院新建楼房工地触电致2死事故评估报告公布，多方被处罚 ThePaper.cn
