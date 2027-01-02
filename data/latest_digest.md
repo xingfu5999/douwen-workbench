@@ -1,83 +1,83 @@
-# 抖闻工坊 · Horizon 每日实时核验简报 (2027-01-01)
+# 抖闻工坊 · Horizon 每日实时核验简报 (2027-01-02)
 
 > 抓取窗口：最近 24 小时 | 精选条数：16 条（已强化同题去重与合规防误导标注）
 
-## 1. [金融投资] 证监会回应三起特别代表人诉讼宣判 合计支持超11万名投资者获赔超23亿元
-- **评分**：9.6/10 | **首发时间**：2027-01-01 04:23 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZm1rUHNjeF9WUGFSQ2ZSMEEzVEZwMllGbUgzdDZ0V0FLbk82WGJnMmIzZWtiaWdHSHNhend1UzgyWTFqVUZxWFc3cU42SEF6WDZ6VWo0VmZMMHZOUXJjYzFfeUhVQQ?oc=5
-- **客观摘要**：证监会回应三起特别代表人诉讼宣判 合计支持超11万名投资者获赔超23亿元 东方财富
+## 1. [金融投资] 562万亿、18连板、一签赚56万、三桶油首次集体涨停、茅台重夺股王！一图拆解2026A股亮点数据
+- **评分**：9.6/10 | **首发时间**：2027-01-01 17:11 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scXBRUWFiMjlKcUdmOFZWQUh6QjhpZTdxcWRqQ2dtaUlmekV3a29fT3o1dzk2SURwZjR0Q2xWYUhuZko3ZXJuWERaVWY4dnBwcTRjS1gtZ0V3SEd3dVF3eXlTQVJ0Zw?oc=5
+- **客观摘要**：562万亿、18连板、一签赚56万、三桶油首次集体涨停、茅台重夺股王！一图拆解2026A股亮点数据 东方财富
 
-## 2. [民生切身] 外卖补贴“十条”发布：不得要求商家或骑手承担补贴成本 据央视新闻报道，12月30日，市场监管总局官网发布《外卖平台补贴行为规范十条》。规范外卖平台补贴行为，促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展。外卖补贴“十条”正式落地，不得强
-- **评分**：9.4/10 | **首发时间**：2026-12-31 12:08 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3pnV1hiOHFKS0ZfMDZDanpvWHR1aVpfMXNiQTg1QVV1WUZyY1ZrdDVGczUtYmJsWVNqVXJTYlZ0UVYwNUVqcjZJbVRIZ2U2eG9jSmswdWs0Rm4zRTRHcmRGMHBWM1NheU5iRWJ3S29wOE8yN1Y1VmtaTGIyeGRQNy1sZWFEX3FF?oc=5
-- **客观摘要**：外卖补贴“十条”发布：不得要求商家或骑手承担补贴成本 据央视新闻报道，12月30日，市场监管总局官网发布《外卖平台补贴行为规范十条》。规范外卖平台补贴行为，促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展。外卖补贴“十条”正式落地，不得强 搜狐网
+## 2. [冷门信息差] 加税至35%！特朗普关税大棒砸向加拿大，安大略省省长呼吁对等反制-市场参考
+- **评分**：9.6/10 | **首发时间**：2027-01-01 17:36 | **来源**：部委重磅数据与政策
+- **原文核验**：https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xS0FlQWVxYldwbkJGaHEzMWk2Vl84U0ROeWFYUkVGRmoyTnNGTDhrM1FyN1VHRXppdWNNVEFUVkp5czhEM3FBRGl3UnQ3S2M?oc=5
+- **客观摘要**：加税至35%！特朗普关税大棒砸向加拿大，安大略省省长呼吁对等反制-市场参考 金十数据
 
-## 3. [民生切身] 个税确认最后一天！别忘点这一下，明年到手工资可能少几百|个税APP|杰哥讲财税
-- **评分**：9.4/10 | **首发时间**：2026-12-31 13:07 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTE00dl8wcHZaRk9rdlFiV1AxQ3BZeHRfUW5KRXBHZER5a09ZUGVoN3FybUF4b0lhOXpINU53dU9NczZYbE9PR3gxeUdCTUI2QTZPSlR4LXpuZDFISHlGU0JQbFQtOA?oc=5
-- **客观摘要**：个税确认最后一天！别忘点这一下，明年到手工资可能少几百|个税APP|杰哥讲财税|个税专项附加扣除_新浪新闻 新浪网
+## 3. [金融投资] 2027年A股将怎么走？2026年3股涨超200% 煤炭行业默默涨了20%！
+- **评分**：9.6/10 | **首发时间**：2027-01-02 03:16 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JZWFxR3JKejN0Wlg5RldhS1pkYjBIOTRtQ3c1Z1R2M1hOZkxtaW1EZS1CelN1R1B1NnoxckRxd2tDeGVXQXBBXzVYV2RKUnByUTctdHZqR2VSTE9UQUJsaWZFNnhodw?oc=5
+- **客观摘要**：2027年A股将怎么走？2026年3股涨超200% 煤炭行业默默涨了20%！ 东方财富
 
-## 4. [金融投资] 刘文：美联储或加息到4月 A股有望在春节后有一波小反弹 反转或要等到二季度末
-- **评分**：9.4/10 | **首发时间**：2026-12-31 16:17 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCVVViSlpKeVZzV0pWNGc4WDk0Qk1PSG5WcDRIR2xxaDJxWUZkZ043WnRaSmV1N2F4WkRsSzNhSmNDT0stZU9aZEUtdUF5SXdBLU8yXw?oc=5
-- **客观摘要**：刘文：美联储或加息到4月 A股有望在春节后有一波小反弹 反转或要等到二季度末 第一财经
+## 4. [金融投资] 2026年A股上市公司分红回购总额达2.71万亿元，连续2年超过2.7万亿元
+- **评分**：9.8/10 | **首发时间**：2027-01-02 07:47 | **来源**：财联社/一财重磅
+- **原文核验**：https://news.google.com/rss/articles/CBMiYkFVX3lxTE85TzM1Njd5dnVzd3p6UzgwcDQ3aUwyV1BSSkIzUlRPdEhJenFwYks2UUtJR2VKMmJ0QW1Mbmx2V2NZWGduVHBWX1FTWVdtaHlrN3JqcGZNOUxuSGlhTy12NGN3?oc=5
+- **客观摘要**：2026年A股上市公司分红回购总额达2.71万亿元，连续2年超过2.7万亿元 证券之星
 
-## 5. [社会热点] 今年前11个月上海口岸进出口货值突破13万亿元，占全国比重超26%
-- **评分**：9.4/10 | **首发时间**：2026-12-31 17:18 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMjRHOUtRRTV3NGtnNnJMOTlvVVFlYkRENTEtTS0xSDZUX05XNlMtLXVZT2Z1aGFIaDh0Q1hScFJabU5nUGVPaTQtMXNGN29PTkQwcVB6RTkyVlZNbXRWdg?oc=5
-- **客观摘要**：今年前11个月上海口岸进出口货值突破13万亿元，占全国比重超26% ThePaper.cn
+## 5. [金融投资] 大宗商品2026年回顾：欧亚天然气登顶，黄金盛极而衰，厄尔尼诺吹起农产品
+- **评分**：9.6/10 | **首发时间**：2027-01-01 12:32 | **来源**：财联社/一财重磅 / 全国民生与消费
+- **原文核验**：https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUktWaXNMSXBTZUxFb0V4XzJFdEg5cXVUSTZsQ0Rmb0xnUG4xWllDejJCWXJMM3MzYUNNSjlBc1AzbUNvNW9KY0lIRkNLLVo5WnhHTmxLamdtQnQwVlB5VTdoeEh6RDFoNDktX2NfeGd0RGZpY3VhUlA4cjM2eEhqRWNBakNYcUxi?oc=5
+- **客观摘要**：大宗商品2026年回顾：欧亚天然气登顶，黄金盛极而衰，厄尔尼诺吹起农产品 搜狐网
 
-## 6. [金融投资] 高盛展望2027年：AI投资持续扩张，1月再加息25基点后见顶，11月迎首次降息
-- **评分**：9.4/10 | **首发时间**：2026-12-31 19:40 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHNvVklYWE90TGdJdGtIU2hDRzE3X3BuMkFCekhPSXYxSUwwejN3NnJsRHEwZ3lCTVFHbFVwN19ZYTUyQ3ZLZmd2ZGxtQ1RFVmxPQ1B0TzNrWXQtOGFXcTF4RVh1bU0zNjBGSk1zSmRCRWtVclRPY2VjZjhOb0VRcThNeWJEanVpNEluTzJfMHUyRHJzeHY0Q1NPeGI4MkFSVGExNllZNA?oc=5
-- **客观摘要**：高盛展望2027年：AI投资持续扩张，1月再加息25基点后见顶，11月迎首次降息 富途牛牛
+## 6. [冷门信息差] 从2027年1月1日起，加密货币资产将正式纳入国际收支统计数据。
+- **评分**：9.4/10 | **首发时间**：2027-01-01 13:20 | **来源**：部委重磅数据与政策
+- **原文核验**：https://news.google.com/rss/articles/CBMitwFBVV95cUxNN1NIVHJhRGlka2JNazNYWFl5ZHBlUG52VVE3T1d4NGtHSDNsTFRsblBES3pzU1JrYUI0M19pSWotNERJY2pPbHRxTHRuUmhBQkJ0V1JMZndVLTNOaHRkaUg0QlFxdlZ6NzhDaF9LV3pLeHdIS0dfWVhSdWdxN2dleTZqdDFuYzFWZFRLSFdPRHVvX0JWVWl2MS1SU1dfWHAzNnRKZ2t4a1Ywb0lwSjlIcE5mM0pGUTg?oc=5
+- **客观摘要**：从2027年1月1日起，加密货币资产将正式纳入国际收支统计数据。 Vietnam.vn
 
-## 7. [民生切身] A股2026年收官：40股股价翻番，九州一轨涨近260%成最牛股
-- **评分**：9.4/10 | **首发时间**：2026-12-31 19:44 | **来源**：全国民生与消费
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DS1VxWGZUNDZ6XzZ1Q0pwX2UtT3RuU25sNllSNEVSc3p2SUNLN3A4S1lCc2R1NXhtS1JsRUdpLWZ1Z05nVHk5bFl3MXU0WktGOHZvLVJacTRidXRzLTNhZQ?oc=5
-- **客观摘要**：A股2026年收官：40股股价翻番，九州一轨涨近260%成最牛股 ThePaper.cn
+## 7. [冷门信息差] 2027年汽车“国补”不再覆盖燃油车 新购新能源乘用车、新能源皮卡车可享补贴
+- **评分**：9.8/10 | **首发时间**：2027-01-01 14:22 | **来源**：部委重磅数据与政策 / 全国民生与消费 / 硬科技与产业拐点
+- **原文核验**：https://news.google.com/rss/articles/CBMiVkFVX3lxTFBURi14YjFoUDZfb2R6T2hucDVtM3V3UXRnWmRfWGdTLXo2NEJENVlLcUlRQUxlYkVpMjVaYzlwNFdITFFDdlBFbHdBT0hmdE40VFlZVG5n?oc=5
+- **客观摘要**：2027年汽车“国补”不再覆盖燃油车 新购新能源乘用车、新能源皮卡车可享补贴 腾讯新闻
 
-## 8. [冷门信息差] 国务院关税税则委员会发布公告：调整对原产于加拿大的部分进口商品加征关税措施！商务部调整对加拿大反歧视措施
-- **评分**：9.4/10 | **首发时间**：2026-12-31 19:48 | **来源**：部委重磅数据与政策
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hT2ZEYUN3eUpIdmt3NVFCTWdSc2xJQXZhZXQ4U01DdVF3NVBVR0JXRFlvWkpWc1QwMGRFYW1uSURMOUF6ZDZTMFZfRWJVc3hqS01XYWx2MUNqbzV0dzFDaw?oc=5
-- **客观摘要**：国务院关税税则委员会发布公告：调整对原产于加拿大的部分进口商品加征关税措施！商务部调整对加拿大反歧视措施 东方财富
+## 8. [民生切身] #129万抗癌针纳入医保后患者自付10万# 新的一年，总会有新的希望，对于癌症患者这是生的可能，能让老百姓付的起了。 ​
+- **评分**：9.4/10 | **首发时间**：2027-01-01 23:25 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTE42ZGdEcnJaT1cxSDRtUms5MlF4d1RWX3hmazhxalQyZDhkMDRwSjRMQWRBLXZTQWtQR3l3WGFhRHpsczNZUndWZ1FicHVsOUdKanFaYmRoWHRsN0M3TXFadFJoSQ?oc=5
+- **客观摘要**：#129万抗癌针纳入医保后患者自付10万# 新的一年，总会有新的希望，对于癌症患者这是生的可能，能让老百姓付的起了。 ​ 新浪网
 
-## 9. [金融投资] 2027投资方向怎么选？首席集体展望：看好黄金、红利公用事业，消费要精挑细选
-- **评分**：9.4/10 | **首发时间**：2026-12-31 21:26 | **来源**：财联社/一财重磅
-- **原文核验**：https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoc2xJbnpZMDQxeEhTNjkwRHNEY3VBRWJCa0xtc0lQSE1MLTZYVndvajViLS1fbmxobUE2c0t6N0t4QlNLNEw5QkdwaXgtaERFZHA3bGRUZVplVFEz?oc=5
-- **客观摘要**：2027投资方向怎么选？首席集体展望：看好黄金、红利公用事业，消费要精挑细选 证券时报
+## 9. [民生切身] 上海网约车新规仅5天，荒唐一幕上演，人民日报犀利锐评, 字字诛心！
+- **评分**：9.4/10 | **首发时间**：2027-01-02 01:43 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubVJrOUVMUTc3NUdscVVJUFZEYWNhS1hXOXhiZUtOdUhVUDFWVHloRTR2VTBpTmNlcWVjdlVjUW5sZHc5bWdPSXpRY0ZGcndpVjJ5a0I3b2IwT1MtVlRfLUNqQnc?oc=5
+- **客观摘要**：上海网约车新规仅5天，荒唐一幕上演，人民日报犀利锐评, 字字诛心！ 网易新闻客户端
 
-## 10. [冷门信息差] 财政部、国家发改委、工信部、商务部、央行、金融监管总局，联合发布《通知》
-- **评分**：9.4/10 | **首发时间**：2026-12-31 23:42 | **来源**：部委重磅数据与政策
-- **原文核验**：https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENUVnSklnLVVVS3BuYnVGSGNyLWVlU2owalhsY2NJeVF6TnRUUVRjR3RWcV9yTHF6dnl6V1UtT3ltM2JTSERBZ2lJcUxwTC1ReWNHQ2Z0N2h4OVpadWc?oc=5
-- **客观摘要**：财政部、国家发改委、工信部、商务部、央行、金融监管总局，联合发布《通知》 京报网
+## 10. [民生切身] 129 万抗癌针纳入医保，广州患者自付最低约2 万|瑞基奥仑赛注射液|国家医保局
+- **评分**：9.4/10 | **首发时间**：2027-01-02 06:02 | **来源**：央媒民生新规
+- **原文核验**：https://news.google.com/rss/articles/CBMiY0FVX3lxTE11anJ3NlFFcmo5R0tPa29zMkVjVjJZX0RORTRlNFJkUWRGUnR5c1RMNFlTcGptS21IRXBRXzNYSjlxeXg5N1pCUzJtVkhZQ3BXTHZfRzBlVmR2bXNwdVRscTVNVQ?oc=5
+- **客观摘要**：129 万抗癌针纳入医保，广州患者自付最低约2 万|瑞基奥仑赛注射液|国家医保局|倍诺达_新浪新闻 新浪网
 
-## 11. [民生切身] 法国总理：法国正遭遇规模和强度空前的网络攻击 AI让攻击“工业化”_天维新闻频道 - Skykiwi.com
-- **评分**：9.4/10 | **首发时间**：2027-01-01 06:20 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMibEFVX3lxTE5MdGxPZWlQOXRHZnZfTUFhTEZOaE9EdTBKeDBQNWlyZ1RMQXRnZE1NSzR5TWxYUFlhQW9xUnlPVUJFTjNKUThIcXh0aXpnZWdEdllBQTJXSVFRWFpUWlpqSXVSR1ZjNHhMT2wxOA?oc=5
-- **客观摘要**：法国总理：法国正遭遇规模和强度空前的网络攻击 AI让攻击“工业化”_天维新闻频道 - Skykiwi.com SKYKIWI
+## 11. [民生切身] 一年销毁15.7万个包和鞋子等，总价值超5亿元！Gucci母公司首次披露：为保高价，宁愿销毁也不降价！
+- **评分**：9.6/10 | **首发时间**：2027-01-02 07:08 | **来源**：全国民生与消费 / 全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE45YjEtZkFVZWc2QVQ1SXBXR3ZSR05mSkYwWEY3VE5PRkstdDYyckl2T1dwVE1CMTZYckp1ZlZFaUo2Snpod1luV1dzMUc2WGdQMmJJM0phajdSSmhFczNwRw?oc=5
+- **客观摘要**：一年销毁15.7万个包和鞋子等，总价值超5亿元！Gucci母公司首次披露：为保高价，宁愿销毁也不降价！ ThePaper.cn
 
-## 12. [民生切身] 一觉醒来，国际油价飙升，布油涨破90美元，黄金白银齐涨；特朗普被曝尚未决定对伊朗动武；霍尔木兹海峡附近发生四起油轮爆炸事件
-- **评分**：9.4/10 | **首发时间**：2027-01-01 07:44 | **来源**：央媒民生新规
-- **原文核验**：https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fTHA1cjAxZVJjSy16MTdCMjFFeFFXVWZxYTE5WVVVNTdPWExVZWFRMFFGV3N0aXNYWEFOUmFTT1NYcGtWd2lWWUNEVTBFa2tfSDhxckVZcHljZ2M2WDNtTGpR?oc=5
-- **客观摘要**：一觉醒来，国际油价飙升，布油涨破90美元，黄金白银齐涨；特朗普被曝尚未决定对伊朗动武；霍尔木兹海峡附近发生四起油轮爆炸事件 同花顺财经
+## 12. [民生切身] 新机发布后老款会降价多少？安卓首降10%-15%、iPhone千元级降幅，各品牌抄底时机+价格版本表+FAQ
+- **评分**：9.4/10 | **首发时间**：2027-01-02 07:25 | **来源**：全国民生与消费
+- **原文核验**：https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWVGR3J4bjBnMlBQdjRhRWozUzJ2OUQzX1N4VGRzVXB1VXpTWXRkSzdEcnFkR3puX1VMYk04YlhWQlJqWHNTd19XY1ZHNWs1bEV0N2NkcmgtN2RwbE5PTXZCVzBRRlh5RkZvTkxTeldRQUJUa0lueXhwdTZUOVJROFJLSVc?oc=5
+- **客观摘要**：新机发布后老款会降价多少？安卓首降10%-15%、iPhone千元级降幅，各品牌抄底时机+价格版本表+FAQ 新浪财经
 
-## 13. [社会热点] 北京门头沟区通报“明代石牌坊被写标语”：2010年已发现，正进一步研究涂污清除实验性方案
-- **评分**：9.2/10 | **首发时间**：2026-12-31 12:03 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmdVdzelMzRHRVcWVwLXN1UGU5czNxMmNRcldkZnJsSkZWMjhfRjVNdnp0aEI3OHpEVEZGM05HUDFMNmpTWGxpcjJMLUxpNDgtUEZCbDhhblZfWTlMWHZ6dA?oc=5
-- **客观摘要**：北京门头沟区通报“明代石牌坊被写标语”：2010年已发现，正进一步研究涂污清除实验性方案 ThePaper.cn
+## 13. [社会热点] 男子开大货车，推着小汽车行驶约百米，警方通报：货车存在视线盲区且车内音响音量过大
+- **评分**：9.2/10 | **首发时间**：2027-01-01 13:12 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TWUQ3ODVLYWlocHJUX1VWNy1XMXdUNTlOM0N0enYxRDRsUzk2dkFxZGM2eUlVNzZOT2tYMl81aHhPTlhsLVQzOEcyTVp6TnhEMnZ2V3l5aS1rR1ZwckNLSw?oc=5
+- **客观摘要**：男子开大货车，推着小汽车行驶约百米，警方通报：货车存在视线盲区且车内音响音量过大 ThePaper.cn
 
-## 14. [社会热点] 全球金融系统遭遇AI攻击潮！网络攻击到底发生了哪些变化？个人如何保障安全？
-- **评分**：9.4/10 | **首发时间**：2026-12-31 12:05 | **来源**：全网权威热点 / 硬科技与产业拐点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BWmVmTFUyNktlLTNDZDUxeHZlRUlwbVFHa256WTJHb0g4dWE4Tm1kNUhJZzRwNkUyUUxQMVVEVzN3amZnU0otdlFSWXR6Wl9TNWdBUUZjM1M2MEdDaXNlSA?oc=5
-- **客观摘要**：全球金融系统遭遇AI攻击潮！网络攻击到底发生了哪些变化？个人如何保障安全？ ThePaper.cn
+## 14. [社会热点] 泰国警方抓获一名44岁中国籍男子：逾期居留1069天，还发现其涉国际刑警红色通缉令，案件与洗钱网络有关；抓捕现场画面曝光
+- **评分**：9.2/10 | **首发时间**：2027-01-01 14:23 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tRlZqMU5ickhrZXhUOFVvZS1OMTdhd0lIc1QxSVZjZnE5MUtaenQ2cWFWRm5DdlJucU9iR3U0SWdiZnljZmx1N0xEa2tKRXVYbjhSVWdZS2M5ZlY1TmEwYw?oc=5
+- **客观摘要**：泰国警方抓获一名44岁中国籍男子：逾期居留1069天，还发现其涉国际刑警红色通缉令，案件与洗钱网络有关；抓捕现场画面曝光 ThePaper.cn
 
-## 15. [冷门信息差] 特朗普签署公告：2027年起美国对进口精炼铜征收15%关税
-- **评分**：9.4/10 | **首发时间**：2026-12-31 13:18 | **来源**：硬科技与产业拐点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CM0x0ZU9zdmYxRzRHTjg1OTFhdmM1cDVqMTVXdmRwZGhMQUZGdkotZzRTRnBSMlNZbmZVMlB1SnQzZm4zUEk5NFlGamUxdWV3Y29GeFVOeDQ2OHlyUEhUOQ?oc=5
-- **客观摘要**：特朗普签署公告：2027年起美国对进口精炼铜征收15%关税 ThePaper.cn
+## 15. [社会热点] 张一山回应“被传访问擦边博主”：真恶心人啊，没想到新年的第一份礼物，居然是一个免费的热搜，我先笑纳了
+- **评分**：9.2/10 | **首发时间**：2027-01-01 17:57 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5enpLZGYtNjItSEFmRWFlR1B2Y0lGNUJOZFNmVVpmbWtwOGJuSXVydUZuZEhFVmhmZjFmZ0hoZGRRRnVUa0Zra0FzMDk4Yi1DSHFvdTN1dUdGTHlGTjBTeA?oc=5
+- **客观摘要**：张一山回应“被传访问擦边博主”：真恶心人啊，没想到新年的第一份礼物，居然是一个免费的热搜，我先笑纳了 ThePaper.cn
 
-## 16. [社会热点] 广州理工学院新建楼房工地触电致2死事故评估报告公布，多方被处罚
-- **评分**：9.2/10 | **首发时间**：2026-12-31 14:26 | **来源**：全网权威热点
-- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KSEo1Q0VuSXVoUHVDT01SaEl2RDRuaEpyRndSTVFQM0FHdUlkb2daazlEYXNPY3ptTF81Q0xxLUkxX2Q5S0RJU01fQ01WaEc1ZDRVd0ozN1dUUDI2RTZhVg?oc=5
-- **客观摘要**：广州理工学院新建楼房工地触电致2死事故评估报告公布，多方被处罚 ThePaper.cn
+## 16. [社会热点] Gucci母公司首次披露：一年报废15.7万件奢侈品，总重88.4吨，总值约为7850万美元
+- **评分**：9.2/10 | **首发时间**：2027-01-01 18:29 | **来源**：全网权威热点
+- **原文核验**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZcF9PRE1XQWZ1bmxfTDFmbl8yVmFqOGdEY1UxMGNpWTNtd0IybzB0TVg0eng1Q1JsMFRWT1o2dXYycnZfc282ajZ0bFJZUHBhdWNXUFhSVGxkdG9Bc1p0Qw?oc=5
+- **客观摘要**：Gucci母公司首次披露：一年报废15.7万件奢侈品，总重88.4吨，总值约为7850万美元 ThePaper.cn
